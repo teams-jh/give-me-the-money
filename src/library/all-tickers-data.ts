@@ -20,6 +20,7 @@ import data_kr_000400 from '../db/kr/tickers/000400.json';
 import data_kr_000440 from '../db/kr/tickers/000440.json';
 import data_kr_0004V0 from '../db/kr/tickers/0004V0.json';
 import data_kr_000500 from '../db/kr/tickers/000500.json';
+import data_kr_000640 from '../db/kr/tickers/000640.json';
 import data_kr_000660 from '../db/kr/tickers/000660.json';
 import data_kr_000670 from '../db/kr/tickers/000670.json';
 import data_kr_000720 from '../db/kr/tickers/000720.json';
@@ -28,7 +29,6 @@ import data_kr_0007J0 from '../db/kr/tickers/0007J0.json';
 import data_kr_000810 from '../db/kr/tickers/000810.json';
 import data_kr_000815 from '../db/kr/tickers/000815.json';
 import data_kr_000880 from '../db/kr/tickers/000880.json';
-import data_kr_00088K from '../db/kr/tickers/00088K.json';
 import data_kr_0008Z0 from '../db/kr/tickers/0008Z0.json';
 import data_kr_000990 from '../db/kr/tickers/000990.json';
 import data_kr_0009K0 from '../db/kr/tickers/0009K0.json';
@@ -40,12 +40,11 @@ import data_kr_0010V0 from '../db/kr/tickers/0010V0.json';
 import data_kr_001120 from '../db/kr/tickers/001120.json';
 import data_kr_0011A0 from '../db/kr/tickers/0011A0.json';
 import data_kr_0011T0 from '../db/kr/tickers/0011T0.json';
-import data_kr_001270 from '../db/kr/tickers/001270.json';
 import data_kr_0013V0 from '../db/kr/tickers/0013V0.json';
 import data_kr_001430 from '../db/kr/tickers/001430.json';
 import data_kr_001440 from '../db/kr/tickers/001440.json';
 import data_kr_001450 from '../db/kr/tickers/001450.json';
-import data_kr_001510 from '../db/kr/tickers/001510.json';
+import data_kr_001530 from '../db/kr/tickers/001530.json';
 import data_kr_001540 from '../db/kr/tickers/001540.json';
 import data_kr_001570 from '../db/kr/tickers/001570.json';
 import data_kr_0015G0 from '../db/kr/tickers/0015G0.json';
@@ -54,6 +53,7 @@ import data_kr_0015S0 from '../db/kr/tickers/0015S0.json';
 import data_kr_001680 from '../db/kr/tickers/001680.json';
 import data_kr_001720 from '../db/kr/tickers/001720.json';
 import data_kr_001740 from '../db/kr/tickers/001740.json';
+import data_kr_0017J0 from '../db/kr/tickers/0017J0.json';
 import data_kr_001800 from '../db/kr/tickers/001800.json';
 import data_kr_001810 from '../db/kr/tickers/001810.json';
 import data_kr_001820 from '../db/kr/tickers/001820.json';
@@ -65,12 +65,14 @@ import data_kr_002380 from '../db/kr/tickers/002380.json';
 import data_kr_002680 from '../db/kr/tickers/002680.json';
 import data_kr_002790 from '../db/kr/tickers/002790.json';
 import data_kr_002800 from '../db/kr/tickers/002800.json';
+import data_kr_002840 from '../db/kr/tickers/002840.json';
 import data_kr_002960 from '../db/kr/tickers/002960.json';
 import data_kr_003090 from '../db/kr/tickers/003090.json';
 import data_kr_003100 from '../db/kr/tickers/003100.json';
 import data_kr_003160 from '../db/kr/tickers/003160.json';
 import data_kr_003230 from '../db/kr/tickers/003230.json';
 import data_kr_003240 from '../db/kr/tickers/003240.json';
+import data_kr_003300 from '../db/kr/tickers/003300.json';
 import data_kr_003310 from '../db/kr/tickers/003310.json';
 import data_kr_003380 from '../db/kr/tickers/003380.json';
 import data_kr_003470 from '../db/kr/tickers/003470.json';
@@ -83,6 +85,7 @@ import data_kr_003670 from '../db/kr/tickers/003670.json';
 import data_kr_003690 from '../db/kr/tickers/003690.json';
 import data_kr_003800 from '../db/kr/tickers/003800.json';
 import data_kr_003850 from '../db/kr/tickers/003850.json';
+import data_kr_0039P0 from '../db/kr/tickers/0039P0.json';
 import data_kr_004000 from '../db/kr/tickers/004000.json';
 import data_kr_004020 from '../db/kr/tickers/004020.json';
 import data_kr_004170 from '../db/kr/tickers/004170.json';
@@ -94,7 +97,6 @@ import data_kr_004780 from '../db/kr/tickers/004780.json';
 import data_kr_004800 from '../db/kr/tickers/004800.json';
 import data_kr_004990 from '../db/kr/tickers/004990.json';
 import data_kr_005070 from '../db/kr/tickers/005070.json';
-import data_kr_005090 from '../db/kr/tickers/005090.json';
 import data_kr_005160 from '../db/kr/tickers/005160.json';
 import data_kr_005180 from '../db/kr/tickers/005180.json';
 import data_kr_005290 from '../db/kr/tickers/005290.json';
@@ -124,7 +126,6 @@ import data_kr_006260 from '../db/kr/tickers/006260.json';
 import data_kr_006280 from '../db/kr/tickers/006280.json';
 import data_kr_006340 from '../db/kr/tickers/006340.json';
 import data_kr_006360 from '../db/kr/tickers/006360.json';
-import data_kr_006380 from '../db/kr/tickers/006380.json';
 import data_kr_006400 from '../db/kr/tickers/006400.json';
 import data_kr_006620 from '../db/kr/tickers/006620.json';
 import data_kr_006650 from '../db/kr/tickers/006650.json';
@@ -147,7 +148,6 @@ import data_kr_007720 from '../db/kr/tickers/007720.json';
 import data_kr_007770 from '../db/kr/tickers/007770.json';
 import data_kr_007810 from '../db/kr/tickers/007810.json';
 import data_kr_007820 from '../db/kr/tickers/007820.json';
-import data_kr_008290 from '../db/kr/tickers/008290.json';
 import data_kr_0082N0 from '../db/kr/tickers/0082N0.json';
 import data_kr_008370 from '../db/kr/tickers/008370.json';
 import data_kr_008470 from '../db/kr/tickers/008470.json';
@@ -188,6 +188,7 @@ import data_kr_011370 from '../db/kr/tickers/011370.json';
 import data_kr_011560 from '../db/kr/tickers/011560.json';
 import data_kr_011780 from '../db/kr/tickers/011780.json';
 import data_kr_011790 from '../db/kr/tickers/011790.json';
+import data_kr_0117P0 from '../db/kr/tickers/0117P0.json';
 import data_kr_012210 from '../db/kr/tickers/012210.json';
 import data_kr_012330 from '../db/kr/tickers/012330.json';
 import data_kr_012340 from '../db/kr/tickers/012340.json';
@@ -215,13 +216,14 @@ import data_kr_014820 from '../db/kr/tickers/014820.json';
 import data_kr_014940 from '../db/kr/tickers/014940.json';
 import data_kr_014950 from '../db/kr/tickers/014950.json';
 import data_kr_014970 from '../db/kr/tickers/014970.json';
+import data_kr_0155E0 from '../db/kr/tickers/0155E0.json';
+import data_kr_0156T0 from '../db/kr/tickers/0156T0.json';
 import data_kr_015710 from '../db/kr/tickers/015710.json';
 import data_kr_015750 from '../db/kr/tickers/015750.json';
 import data_kr_015760 from '../db/kr/tickers/015760.json';
 import data_kr_016100 from '../db/kr/tickers/016100.json';
 import data_kr_016250 from '../db/kr/tickers/016250.json';
 import data_kr_016360 from '../db/kr/tickers/016360.json';
-import data_kr_016380 from '../db/kr/tickers/016380.json';
 import data_kr_016600 from '../db/kr/tickers/016600.json';
 import data_kr_016670 from '../db/kr/tickers/016670.json';
 import data_kr_016790 from '../db/kr/tickers/016790.json';
@@ -266,6 +268,8 @@ import data_kr_021240 from '../db/kr/tickers/021240.json';
 import data_kr_021320 from '../db/kr/tickers/021320.json';
 import data_kr_021650 from '../db/kr/tickers/021650.json';
 import data_kr_021880 from '../db/kr/tickers/021880.json';
+import data_kr_0218L0 from '../db/kr/tickers/0218L0.json';
+import data_kr_0220W0 from '../db/kr/tickers/0220W0.json';
 import data_kr_022100 from '../db/kr/tickers/022100.json';
 import data_kr_022220 from '../db/kr/tickers/022220.json';
 import data_kr_023160 from '../db/kr/tickers/023160.json';
@@ -290,16 +294,7 @@ import data_kr_024850 from '../db/kr/tickers/024850.json';
 import data_kr_024880 from '../db/kr/tickers/024880.json';
 import data_kr_024910 from '../db/kr/tickers/024910.json';
 import data_kr_024940 from '../db/kr/tickers/024940.json';
-import data_kr_024950 from '../db/kr/tickers/024950.json';
-import data_kr_025320 from '../db/kr/tickers/025320.json';
-import data_kr_025440 from '../db/kr/tickers/025440.json';
 import data_kr_025540 from '../db/kr/tickers/025540.json';
-import data_kr_025550 from '../db/kr/tickers/025550.json';
-import data_kr_025770 from '../db/kr/tickers/025770.json';
-import data_kr_025870 from '../db/kr/tickers/025870.json';
-import data_kr_025880 from '../db/kr/tickers/025880.json';
-import data_kr_025900 from '../db/kr/tickers/025900.json';
-import data_kr_025950 from '../db/kr/tickers/025950.json';
 import data_kr_026960 from '../db/kr/tickers/026960.json';
 import data_kr_028050 from '../db/kr/tickers/028050.json';
 import data_kr_028260 from '../db/kr/tickers/028260.json';
@@ -316,7 +311,6 @@ import data_kr_032640 from '../db/kr/tickers/032640.json';
 import data_kr_032830 from '../db/kr/tickers/032830.json';
 import data_kr_032940 from '../db/kr/tickers/032940.json';
 import data_kr_033170 from '../db/kr/tickers/033170.json';
-import data_kr_033240 from '../db/kr/tickers/033240.json';
 import data_kr_033780 from '../db/kr/tickers/033780.json';
 import data_kr_034020 from '../db/kr/tickers/034020.json';
 import data_kr_034220 from '../db/kr/tickers/034220.json';
@@ -359,6 +353,7 @@ import data_kr_064400 from '../db/kr/tickers/064400.json';
 import data_kr_064960 from '../db/kr/tickers/064960.json';
 import data_kr_066570 from '../db/kr/tickers/066570.json';
 import data_kr_066575 from '../db/kr/tickers/066575.json';
+import data_kr_066970 from '../db/kr/tickers/066970.json';
 import data_kr_067280 from '../db/kr/tickers/067280.json';
 import data_kr_068270 from '../db/kr/tickers/068270.json';
 import data_kr_069260 from '../db/kr/tickers/069260.json';
@@ -371,7 +366,6 @@ import data_kr_071970 from '../db/kr/tickers/071970.json';
 import data_kr_073240 from '../db/kr/tickers/073240.json';
 import data_kr_073490 from '../db/kr/tickers/073490.json';
 import data_kr_074600 from '../db/kr/tickers/074600.json';
-import data_kr_075580 from '../db/kr/tickers/075580.json';
 import data_kr_077970 from '../db/kr/tickers/077970.json';
 import data_kr_078930 from '../db/kr/tickers/078930.json';
 import data_kr_079160 from '../db/kr/tickers/079160.json';
@@ -403,7 +397,6 @@ import data_kr_103140 from '../db/kr/tickers/103140.json';
 import data_kr_103590 from '../db/kr/tickers/103590.json';
 import data_kr_104830 from '../db/kr/tickers/104830.json';
 import data_kr_105560 from '../db/kr/tickers/105560.json';
-import data_kr_108320 from '../db/kr/tickers/108320.json';
 import data_kr_111770 from '../db/kr/tickers/111770.json';
 import data_kr_112610 from '../db/kr/tickers/112610.json';
 import data_kr_114090 from '../db/kr/tickers/114090.json';
@@ -419,7 +412,6 @@ import data_kr_139480 from '../db/kr/tickers/139480.json';
 import data_kr_161390 from '../db/kr/tickers/161390.json';
 import data_kr_161890 from '../db/kr/tickers/161890.json';
 import data_kr_175330 from '../db/kr/tickers/175330.json';
-import data_kr_178920 from '../db/kr/tickers/178920.json';
 import data_kr_180640 from '../db/kr/tickers/180640.json';
 import data_kr_181710 from '../db/kr/tickers/181710.json';
 import data_kr_185750 from '../db/kr/tickers/185750.json';
@@ -443,9 +435,11 @@ import data_kr_263700 from '../db/kr/tickers/263700.json';
 import data_kr_267250 from '../db/kr/tickers/267250.json';
 import data_kr_267260 from '../db/kr/tickers/267260.json';
 import data_kr_267270 from '../db/kr/tickers/267270.json';
+import data_kr_268280 from '../db/kr/tickers/268280.json';
 import data_kr_271560 from '../db/kr/tickers/271560.json';
 import data_kr_272210 from '../db/kr/tickers/272210.json';
 import data_kr_278470 from '../db/kr/tickers/278470.json';
+import data_kr_279570 from '../db/kr/tickers/279570.json';
 import data_kr_280360 from '../db/kr/tickers/280360.json';
 import data_kr_281820 from '../db/kr/tickers/281820.json';
 import data_kr_282330 from '../db/kr/tickers/282330.json';
@@ -479,12 +473,13 @@ import data_kr_417970 from '../db/kr/tickers/417970.json';
 import data_kr_439260 from '../db/kr/tickers/439260.json';
 import data_kr_443060 from '../db/kr/tickers/443060.json';
 import data_kr_450080 from '../db/kr/tickers/450080.json';
+import data_kr_453340 from '../db/kr/tickers/453340.json';
 import data_kr_454910 from '../db/kr/tickers/454910.json';
-import data_kr_456040 from '../db/kr/tickers/456040.json';
 import data_kr_457190 from '../db/kr/tickers/457190.json';
 import data_kr_462870 from '../db/kr/tickers/462870.json';
 import data_kr_475150 from '../db/kr/tickers/475150.json';
 import data_kr_482630 from '../db/kr/tickers/482630.json';
+import data_kr_483650 from '../db/kr/tickers/483650.json';
 import data_kr_489790 from '../db/kr/tickers/489790.json';
 import data_kr_499790 from '../db/kr/tickers/499790.json';
 import data_us_A from '../db/us/tickers/A.json';
@@ -494,7 +489,6 @@ import data_us_ABBV from '../db/us/tickers/ABBV.json';
 import data_us_ABEV from '../db/us/tickers/ABEV.json';
 import data_us_ABNB from '../db/us/tickers/ABNB.json';
 import data_us_ABT from '../db/us/tickers/ABT.json';
-import data_us_ABVX from '../db/us/tickers/ABVX.json';
 import data_us_ACGL from '../db/us/tickers/ACGL.json';
 import data_us_ACN from '../db/us/tickers/ACN.json';
 import data_us_ADBE from '../db/us/tickers/ADBE.json';
@@ -512,7 +506,6 @@ import data_us_AES from '../db/us/tickers/AES.json';
 import data_us_AFG from '../db/us/tickers/AFG.json';
 import data_us_AFL from '../db/us/tickers/AFL.json';
 import data_us_AFRM from '../db/us/tickers/AFRM.json';
-import data_us_AG from '../db/us/tickers/AG.json';
 import data_us_AGI from '../db/us/tickers/AGI.json';
 import data_us_AGNC from '../db/us/tickers/AGNC.json';
 import data_us_AHR from '../db/us/tickers/AHR.json';
@@ -538,7 +531,6 @@ import data_us_AMD from '../db/us/tickers/AMD.json';
 import data_us_AME from '../db/us/tickers/AME.json';
 import data_us_AMGN from '../db/us/tickers/AMGN.json';
 import data_us_AMH from '../db/us/tickers/AMH.json';
-import data_us_AMKR from '../db/us/tickers/AMKR.json';
 import data_us_AMP from '../db/us/tickers/AMP.json';
 import data_us_AMRZ from '../db/us/tickers/AMRZ.json';
 import data_us_AMT from '../db/us/tickers/AMT.json';
@@ -559,7 +551,6 @@ import data_us_ARGX from '../db/us/tickers/ARGX.json';
 import data_us_ARM from '../db/us/tickers/ARM.json';
 import data_us_ARMK from '../db/us/tickers/ARMK.json';
 import data_us_ARW from '../db/us/tickers/ARW.json';
-import data_us_ARWR from '../db/us/tickers/ARWR.json';
 import data_us_ARXS from '../db/us/tickers/ARXS.json';
 import data_us_AS from '../db/us/tickers/AS.json';
 import data_us_ASML from '../db/us/tickers/ASML.json';
@@ -569,14 +560,12 @@ import data_us_ASX from '../db/us/tickers/ASX.json';
 import data_us_ATI from '../db/us/tickers/ATI.json';
 import data_us_ATO from '../db/us/tickers/ATO.json';
 import data_us_AU from '../db/us/tickers/AU.json';
-import data_us_AUR from '../db/us/tickers/AUR.json';
 import data_us_AVGO from '../db/us/tickers/AVGO.json';
 import data_us_AVTR from '../db/us/tickers/AVTR.json';
 import data_us_AVY from '../db/us/tickers/AVY.json';
 import data_us_AWK from '../db/us/tickers/AWK.json';
 import data_us_AXON from '../db/us/tickers/AXON.json';
 import data_us_AXP from '../db/us/tickers/AXP.json';
-import data_us_AXSM from '../db/us/tickers/AXSM.json';
 import data_us_AYI from '../db/us/tickers/AYI.json';
 import data_us_AZN from '../db/us/tickers/AZN.json';
 import data_us_B from '../db/us/tickers/B.json';
@@ -611,7 +600,6 @@ import data_us_BJ from '../db/us/tickers/BJ.json';
 import data_us_BKNG from '../db/us/tickers/BKNG.json';
 import data_us_BKR from '../db/us/tickers/BKR.json';
 import data_us_BLK from '../db/us/tickers/BLK.json';
-import data_us_BMNR from '../db/us/tickers/BMNR.json';
 import data_us_BMO from '../db/us/tickers/BMO.json';
 import data_us_BMRN from '../db/us/tickers/BMRN.json';
 import data_us_BMY from '../db/us/tickers/BMY.json';
@@ -621,13 +609,13 @@ import data_us_BNT from '../db/us/tickers/BNT.json';
 import data_us_BNTX from '../db/us/tickers/BNTX.json';
 import data_us_BNY from '../db/us/tickers/BNY.json';
 import data_us_BP from '../db/us/tickers/BP.json';
-import data_us_BPOP from '../db/us/tickers/BPOP.json';
 import data_us_BR from '../db/us/tickers/BR.json';
 import data_us_BRK_A from '../db/us/tickers/BRK-A.json';
 import data_us_BRK_B from '../db/us/tickers/BRK-B.json';
 import data_us_BRO from '../db/us/tickers/BRO.json';
 import data_us_BSAC from '../db/us/tickers/BSAC.json';
 import data_us_BSBR from '../db/us/tickers/BSBR.json';
+import data_us_BSP from '../db/us/tickers/BSP.json';
 import data_us_BSX from '../db/us/tickers/BSX.json';
 import data_us_BSY from '../db/us/tickers/BSY.json';
 import data_us_BTI from '../db/us/tickers/BTI.json';
@@ -659,15 +647,13 @@ import data_us_CDW from '../db/us/tickers/CDW.json';
 import data_us_CEG from '../db/us/tickers/CEG.json';
 import data_us_CF from '../db/us/tickers/CF.json';
 import data_us_CFG from '../db/us/tickers/CFG.json';
-import data_us_CFR from '../db/us/tickers/CFR.json';
 import data_us_CG from '../db/us/tickers/CG.json';
-import data_us_CGNX from '../db/us/tickers/CGNX.json';
 import data_us_CHD from '../db/us/tickers/CHD.json';
 import data_us_CHKP from '../db/us/tickers/CHKP.json';
 import data_us_CHRW from '../db/us/tickers/CHRW.json';
 import data_us_CHT from '../db/us/tickers/CHT.json';
 import data_us_CHTR from '../db/us/tickers/CHTR.json';
-import data_us_CHWY from '../db/us/tickers/CHWY.json';
+import data_us_CHYM from '../db/us/tickers/CHYM.json';
 import data_us_CI from '../db/us/tickers/CI.json';
 import data_us_CIB from '../db/us/tickers/CIB.json';
 import data_us_CIEN from '../db/us/tickers/CIEN.json';
@@ -695,7 +681,6 @@ import data_us_COKE from '../db/us/tickers/COKE.json';
 import data_us_COO from '../db/us/tickers/COO.json';
 import data_us_COP from '../db/us/tickers/COP.json';
 import data_us_COR from '../db/us/tickers/COR.json';
-import data_us_CORT from '../db/us/tickers/CORT.json';
 import data_us_COST from '../db/us/tickers/COST.json';
 import data_us_CP from '../db/us/tickers/CP.json';
 import data_us_CPAY from '../db/us/tickers/CPAY.json';
@@ -719,17 +704,14 @@ import data_us_CSL from '../db/us/tickers/CSL.json';
 import data_us_CSX from '../db/us/tickers/CSX.json';
 import data_us_CTAS from '../db/us/tickers/CTAS.json';
 import data_us_CTSH from '../db/us/tickers/CTSH.json';
-import data_us_CTVA from '../db/us/tickers/CTVA.json';
 import data_us_CVE from '../db/us/tickers/CVE.json';
 import data_us_CVNA from '../db/us/tickers/CVNA.json';
 import data_us_CVS from '../db/us/tickers/CVS.json';
 import data_us_CVX from '../db/us/tickers/CVX.json';
 import data_us_CW from '../db/us/tickers/CW.json';
 import data_us_CX from '../db/us/tickers/CX.json';
-import data_us_CYTK from '../db/us/tickers/CYTK.json';
 import data_us_D from '../db/us/tickers/D.json';
 import data_us_DAL from '../db/us/tickers/DAL.json';
-import data_us_DAR from '../db/us/tickers/DAR.json';
 import data_us_DASH from '../db/us/tickers/DASH.json';
 import data_us_DB from '../db/us/tickers/DB.json';
 import data_us_DD from '../db/us/tickers/DD.json';
@@ -744,7 +726,6 @@ import data_us_DHI from '../db/us/tickers/DHI.json';
 import data_us_DHR from '../db/us/tickers/DHR.json';
 import data_us_DINO from '../db/us/tickers/DINO.json';
 import data_us_DIS from '../db/us/tickers/DIS.json';
-import data_us_DKNG from '../db/us/tickers/DKNG.json';
 import data_us_DKS from '../db/us/tickers/DKS.json';
 import data_us_DLR from '../db/us/tickers/DLR.json';
 import data_us_DLTR from '../db/us/tickers/DLTR.json';
@@ -755,7 +736,6 @@ import data_us_DOV from '../db/us/tickers/DOV.json';
 import data_us_DOW from '../db/us/tickers/DOW.json';
 import data_us_DPZ from '../db/us/tickers/DPZ.json';
 import data_us_DRI from '../db/us/tickers/DRI.json';
-import data_us_DRS from '../db/us/tickers/DRS.json';
 import data_us_DT from '../db/us/tickers/DT.json';
 import data_us_DTE from '../db/us/tickers/DTE.json';
 import data_us_DTM from '../db/us/tickers/DTM.json';
@@ -766,6 +746,7 @@ import data_us_DXCM from '../db/us/tickers/DXCM.json';
 import data_us_E from '../db/us/tickers/E.json';
 import data_us_EBAY from '../db/us/tickers/EBAY.json';
 import data_us_EC from '../db/us/tickers/EC.json';
+import data_us_ECHO from '../db/us/tickers/ECHO.json';
 import data_us_ECL from '../db/us/tickers/ECL.json';
 import data_us_ED from '../db/us/tickers/ED.json';
 import data_us_EFX from '../db/us/tickers/EFX.json';
@@ -797,8 +778,6 @@ import data_us_ERIE from '../db/us/tickers/ERIE.json';
 import data_us_ES from '../db/us/tickers/ES.json';
 import data_us_ESLT from '../db/us/tickers/ESLT.json';
 import data_us_ESS from '../db/us/tickers/ESS.json';
-import data_us_ESTC from '../db/us/tickers/ESTC.json';
-import data_us_ET from '../db/us/tickers/ET.json';
 import data_us_ETN from '../db/us/tickers/ETN.json';
 import data_us_ETR from '../db/us/tickers/ETR.json';
 import data_us_EVR from '../db/us/tickers/EVR.json';
@@ -818,6 +797,7 @@ import data_us_FCNCA from '../db/us/tickers/FCNCA.json';
 import data_us_FCX from '../db/us/tickers/FCX.json';
 import data_us_FDS from '../db/us/tickers/FDS.json';
 import data_us_FDX from '../db/us/tickers/FDX.json';
+import data_us_FDXF from '../db/us/tickers/FDXF.json';
 import data_us_FE from '../db/us/tickers/FE.json';
 import data_us_FER from '../db/us/tickers/FER.json';
 import data_us_FERG from '../db/us/tickers/FERG.json';
@@ -841,6 +821,8 @@ import data_us_FNV from '../db/us/tickers/FNV.json';
 import data_us_FOX from '../db/us/tickers/FOX.json';
 import data_us_FOXA from '../db/us/tickers/FOXA.json';
 import data_us_FRHC from '../db/us/tickers/FRHC.json';
+import data_us_FRO from '../db/us/tickers/FRO.json';
+import data_us_FROG from '../db/us/tickers/FROG.json';
 import data_us_FRT from '../db/us/tickers/FRT.json';
 import data_us_FSLR from '../db/us/tickers/FSLR.json';
 import data_us_FTAI from '../db/us/tickers/FTAI.json';
@@ -865,6 +847,7 @@ import data_us_GH from '../db/us/tickers/GH.json';
 import data_us_GIB from '../db/us/tickers/GIB.json';
 import data_us_GILD from '../db/us/tickers/GILD.json';
 import data_us_GIS from '../db/us/tickers/GIS.json';
+import data_us_GKOS from '../db/us/tickers/GKOS.json';
 import data_us_GL from '../db/us/tickers/GL.json';
 import data_us_GLPI from '../db/us/tickers/GLPI.json';
 import data_us_GLW from '../db/us/tickers/GLW.json';
@@ -888,7 +871,6 @@ import data_us_HAL from '../db/us/tickers/HAL.json';
 import data_us_HALO from '../db/us/tickers/HALO.json';
 import data_us_HAS from '../db/us/tickers/HAS.json';
 import data_us_HBAN from '../db/us/tickers/HBAN.json';
-import data_us_HBM from '../db/us/tickers/HBM.json';
 import data_us_HCA from '../db/us/tickers/HCA.json';
 import data_us_HD from '../db/us/tickers/HD.json';
 import data_us_HDB from '../db/us/tickers/HDB.json';
@@ -896,12 +878,11 @@ import data_us_HEI from '../db/us/tickers/HEI.json';
 import data_us_HEI_A from '../db/us/tickers/HEI-A.json';
 import data_us_HIG from '../db/us/tickers/HIG.json';
 import data_us_HII from '../db/us/tickers/HII.json';
-import data_us_HL from '../db/us/tickers/HL.json';
 import data_us_HLN from '../db/us/tickers/HLN.json';
 import data_us_HLT from '../db/us/tickers/HLT.json';
 import data_us_HMC from '../db/us/tickers/HMC.json';
-import data_us_HMY from '../db/us/tickers/HMY.json';
 import data_us_HON from '../db/us/tickers/HON.json';
+import data_us_HONA from '../db/us/tickers/HONA.json';
 import data_us_HOOD from '../db/us/tickers/HOOD.json';
 import data_us_HPE from '../db/us/tickers/HPE.json';
 import data_us_HPQ from '../db/us/tickers/HPQ.json';
@@ -920,8 +901,8 @@ import data_us_IBKR from '../db/us/tickers/IBKR.json';
 import data_us_IBM from '../db/us/tickers/IBM.json';
 import data_us_IBN from '../db/us/tickers/IBN.json';
 import data_us_ICE from '../db/us/tickers/ICE.json';
+import data_us_ICLR from '../db/us/tickers/ICLR.json';
 import data_us_IDXX from '../db/us/tickers/IDXX.json';
-import data_us_IESC from '../db/us/tickers/IESC.json';
 import data_us_IEX from '../db/us/tickers/IEX.json';
 import data_us_IFF from '../db/us/tickers/IFF.json';
 import data_us_IHG from '../db/us/tickers/IHG.json';
@@ -929,17 +910,16 @@ import data_us_ILMN from '../db/us/tickers/ILMN.json';
 import data_us_INCY from '../db/us/tickers/INCY.json';
 import data_us_INFY from '../db/us/tickers/INFY.json';
 import data_us_ING from '../db/us/tickers/ING.json';
+import data_us_INIO from '../db/us/tickers/INIO.json';
 import data_us_INSM from '../db/us/tickers/INSM.json';
 import data_us_INTC from '../db/us/tickers/INTC.json';
 import data_us_INTU from '../db/us/tickers/INTU.json';
 import data_us_INVH from '../db/us/tickers/INVH.json';
 import data_us_IONQ from '../db/us/tickers/IONQ.json';
-import data_us_IONS from '../db/us/tickers/IONS.json';
 import data_us_IOT from '../db/us/tickers/IOT.json';
 import data_us_IP from '../db/us/tickers/IP.json';
 import data_us_IQV from '../db/us/tickers/IQV.json';
 import data_us_IR from '../db/us/tickers/IR.json';
-import data_us_IREN from '../db/us/tickers/IREN.json';
 import data_us_IRM from '../db/us/tickers/IRM.json';
 import data_us_ISRG from '../db/us/tickers/ISRG.json';
 import data_us_IT from '../db/us/tickers/IT.json';
@@ -976,8 +956,9 @@ import data_us_KMI from '../db/us/tickers/KMI.json';
 import data_us_KNX from '../db/us/tickers/KNX.json';
 import data_us_KO from '../db/us/tickers/KO.json';
 import data_us_KR from '../db/us/tickers/KR.json';
+import data_us_KRYS from '../db/us/tickers/KRYS.json';
 import data_us_KSPI from '../db/us/tickers/KSPI.json';
-import data_us_KVUE from '../db/us/tickers/KVUE.json';
+import data_us_KYMR from '../db/us/tickers/KYMR.json';
 import data_us_L from '../db/us/tickers/L.json';
 import data_us_LAMR from '../db/us/tickers/LAMR.json';
 import data_us_LDOS from '../db/us/tickers/LDOS.json';
@@ -1028,7 +1009,6 @@ import data_us_META from '../db/us/tickers/META.json';
 import data_us_MFC from '../db/us/tickers/MFC.json';
 import data_us_MFG from '../db/us/tickers/MFG.json';
 import data_us_MGA from '../db/us/tickers/MGA.json';
-import data_us_MGM from '../db/us/tickers/MGM.json';
 import data_us_MICC from '../db/us/tickers/MICC.json';
 import data_us_MKC from '../db/us/tickers/MKC.json';
 import data_us_MKC_V from '../db/us/tickers/MKC-V.json';
@@ -1042,7 +1022,6 @@ import data_us_MO from '../db/us/tickers/MO.json';
 import data_us_MOG_A from '../db/us/tickers/MOG-A.json';
 import data_us_MOG_B from '../db/us/tickers/MOG-B.json';
 import data_us_MOH from '../db/us/tickers/MOH.json';
-import data_us_MP from '../db/us/tickers/MP.json';
 import data_us_MPC from '../db/us/tickers/MPC.json';
 import data_us_MPLX from '../db/us/tickers/MPLX.json';
 import data_us_MPWR from '../db/us/tickers/MPWR.json';
@@ -1072,7 +1051,6 @@ import data_us_NET from '../db/us/tickers/NET.json';
 import data_us_NFLX from '../db/us/tickers/NFLX.json';
 import data_us_NGG from '../db/us/tickers/NGG.json';
 import data_us_NI from '../db/us/tickers/NI.json';
-import data_us_NIO from '../db/us/tickers/NIO.json';
 import data_us_NKE from '../db/us/tickers/NKE.json';
 import data_us_NLY from '../db/us/tickers/NLY.json';
 import data_us_NMR from '../db/us/tickers/NMR.json';
@@ -1162,8 +1140,7 @@ import data_us_PRAX from '../db/us/tickers/PRAX.json';
 import data_us_PRU from '../db/us/tickers/PRU.json';
 import data_us_PS from '../db/us/tickers/PS.json';
 import data_us_PSA from '../db/us/tickers/PSA.json';
-import data_us_PSKY from '../db/us/tickers/PSKY.json';
-import data_us_PSLV from '../db/us/tickers/PSLV.json';
+import data_us_PSO from '../db/us/tickers/PSO.json';
 import data_us_PSX from '../db/us/tickers/PSX.json';
 import data_us_PTC from '../db/us/tickers/PTC.json';
 import data_us_PUK from '../db/us/tickers/PUK.json';
@@ -1199,7 +1176,6 @@ import data_us_RMD from '../db/us/tickers/RMD.json';
 import data_us_RNR from '../db/us/tickers/RNR.json';
 import data_us_ROIV from '../db/us/tickers/ROIV.json';
 import data_us_ROK from '../db/us/tickers/ROK.json';
-import data_us_ROKU from '../db/us/tickers/ROKU.json';
 import data_us_ROL from '../db/us/tickers/ROL.json';
 import data_us_ROP from '../db/us/tickers/ROP.json';
 import data_us_ROST from '../db/us/tickers/ROST.json';
@@ -1214,10 +1190,8 @@ import data_us_RVMD from '../db/us/tickers/RVMD.json';
 import data_us_RVTY from '../db/us/tickers/RVTY.json';
 import data_us_RY from '../db/us/tickers/RY.json';
 import data_us_RYAAY from '../db/us/tickers/RYAAY.json';
-import data_us_RYAN from '../db/us/tickers/RYAN.json';
 import data_us_SAIL from '../db/us/tickers/SAIL.json';
 import data_us_SAN from '../db/us/tickers/SAN.json';
-import data_us_SANM from '../db/us/tickers/SANM.json';
 import data_us_SAP from '../db/us/tickers/SAP.json';
 import data_us_SBAC from '../db/us/tickers/SBAC.json';
 import data_us_SBS from '../db/us/tickers/SBS.json';
@@ -1235,6 +1209,7 @@ import data_us_SHOP from '../db/us/tickers/SHOP.json';
 import data_us_SHW from '../db/us/tickers/SHW.json';
 import data_us_SITM from '../db/us/tickers/SITM.json';
 import data_us_SJM from '../db/us/tickers/SJM.json';
+import data_us_SKHY from '../db/us/tickers/SKHY.json';
 import data_us_SKM from '../db/us/tickers/SKM.json';
 import data_us_SLB from '../db/us/tickers/SLB.json';
 import data_us_SLF from '../db/us/tickers/SLF.json';
@@ -1254,10 +1229,10 @@ import data_us_SOFI from '../db/us/tickers/SOFI.json';
 import data_us_SOLS from '../db/us/tickers/SOLS.json';
 import data_us_SOLV from '../db/us/tickers/SOLV.json';
 import data_us_SONY from '../db/us/tickers/SONY.json';
+import data_us_SPCX from '../db/us/tickers/SPCX.json';
 import data_us_SPG from '../db/us/tickers/SPG.json';
 import data_us_SPGI from '../db/us/tickers/SPGI.json';
 import data_us_SPOT from '../db/us/tickers/SPOT.json';
-import data_us_SPXC from '../db/us/tickers/SPXC.json';
 import data_us_SPY from '../db/us/tickers/SPY.json';
 import data_us_SQM from '../db/us/tickers/SQM.json';
 import data_us_SRE from '../db/us/tickers/SRE.json';
@@ -1273,7 +1248,6 @@ import data_us_STX from '../db/us/tickers/STX.json';
 import data_us_STZ from '../db/us/tickers/STZ.json';
 import data_us_SU from '../db/us/tickers/SU.json';
 import data_us_SUI from '../db/us/tickers/SUI.json';
-import data_us_SUN from '../db/us/tickers/SUN.json';
 import data_us_SUNB from '../db/us/tickers/SUNB.json';
 import data_us_SUZ from '../db/us/tickers/SUZ.json';
 import data_us_SW from '../db/us/tickers/SW.json';
@@ -1296,7 +1270,6 @@ import data_us_TEM from '../db/us/tickers/TEM.json';
 import data_us_TER from '../db/us/tickers/TER.json';
 import data_us_TEVA from '../db/us/tickers/TEVA.json';
 import data_us_TFC from '../db/us/tickers/TFC.json';
-import data_us_TFII from '../db/us/tickers/TFII.json';
 import data_us_TGT from '../db/us/tickers/TGT.json';
 import data_us_THC from '../db/us/tickers/THC.json';
 import data_us_TIGO from '../db/us/tickers/TIGO.json';
@@ -1327,7 +1300,6 @@ import data_us_TSM from '../db/us/tickers/TSM.json';
 import data_us_TSN from '../db/us/tickers/TSN.json';
 import data_us_TT from '../db/us/tickers/TT.json';
 import data_us_TTE from '../db/us/tickers/TTE.json';
-import data_us_TTMI from '../db/us/tickers/TTMI.json';
 import data_us_TTWO from '../db/us/tickers/TTWO.json';
 import data_us_TU from '../db/us/tickers/TU.json';
 import data_us_TW from '../db/us/tickers/TW.json';
@@ -1367,7 +1339,7 @@ import data_us_VIV from '../db/us/tickers/VIV.json';
 import data_us_VLO from '../db/us/tickers/VLO.json';
 import data_us_VLTO from '../db/us/tickers/VLTO.json';
 import data_us_VMC from '../db/us/tickers/VMC.json';
-import data_us_VNOM from '../db/us/tickers/VNOM.json';
+import data_us_VMRK from '../db/us/tickers/VMRK.json';
 import data_us_VOD from '../db/us/tickers/VOD.json';
 import data_us_VRSK from '../db/us/tickers/VRSK.json';
 import data_us_VRSN from '../db/us/tickers/VRSN.json';
@@ -1380,7 +1352,6 @@ import data_us_VZ from '../db/us/tickers/VZ.json';
 import data_us_W from '../db/us/tickers/W.json';
 import data_us_WAB from '../db/us/tickers/WAB.json';
 import data_us_WAT from '../db/us/tickers/WAT.json';
-import data_us_WBD from '../db/us/tickers/WBD.json';
 import data_us_WCC from '../db/us/tickers/WCC.json';
 import data_us_WCN from '../db/us/tickers/WCN.json';
 import data_us_WDAY from '../db/us/tickers/WDAY.json';
@@ -1395,7 +1366,6 @@ import data_us_WIT from '../db/us/tickers/WIT.json';
 import data_us_WM from '../db/us/tickers/WM.json';
 import data_us_WMB from '../db/us/tickers/WMB.json';
 import data_us_WMG from '../db/us/tickers/WMG.json';
-import data_us_WMS from '../db/us/tickers/WMS.json';
 import data_us_WMT from '../db/us/tickers/WMT.json';
 import data_us_WPC from '../db/us/tickers/WPC.json';
 import data_us_WPM from '../db/us/tickers/WPM.json';
@@ -1413,7 +1383,6 @@ import data_us_WWD from '../db/us/tickers/WWD.json';
 import data_us_WY from '../db/us/tickers/WY.json';
 import data_us_XEL from '../db/us/tickers/XEL.json';
 import data_us_XOM from '../db/us/tickers/XOM.json';
-import data_us_XPEV from '../db/us/tickers/XPEV.json';
 import data_us_XPO from '../db/us/tickers/XPO.json';
 import data_us_XYL from '../db/us/tickers/XYL.json';
 import data_us_XYZ from '../db/us/tickers/XYZ.json';
@@ -1443,6 +1412,7 @@ export const allTickersData: Record<string, TickerData> = {
   '000440.KQ': data_kr_000440 as unknown as TickerData,
   '0004V0.KQ': data_kr_0004V0 as unknown as TickerData,
   '000500.KS': data_kr_000500 as unknown as TickerData,
+  '000640.KS': data_kr_000640 as unknown as TickerData,
   '000660.KS': data_kr_000660 as unknown as TickerData,
   '000670.KS': data_kr_000670 as unknown as TickerData,
   '000720.KS': data_kr_000720 as unknown as TickerData,
@@ -1451,7 +1421,6 @@ export const allTickersData: Record<string, TickerData> = {
   '000810.KS': data_kr_000810 as unknown as TickerData,
   '000815.KS': data_kr_000815 as unknown as TickerData,
   '000880.KS': data_kr_000880 as unknown as TickerData,
-  '00088K.KS': data_kr_00088K as unknown as TickerData,
   '0008Z0.KQ': data_kr_0008Z0 as unknown as TickerData,
   '000990.KS': data_kr_000990 as unknown as TickerData,
   '0009K0.KQ': data_kr_0009K0 as unknown as TickerData,
@@ -1463,12 +1432,11 @@ export const allTickersData: Record<string, TickerData> = {
   '001120.KS': data_kr_001120 as unknown as TickerData,
   '0011A0.KQ': data_kr_0011A0 as unknown as TickerData,
   '0011T0.KQ': data_kr_0011T0 as unknown as TickerData,
-  '001270.KS': data_kr_001270 as unknown as TickerData,
   '0013V0.KQ': data_kr_0013V0 as unknown as TickerData,
   '001430.KS': data_kr_001430 as unknown as TickerData,
   '001440.KS': data_kr_001440 as unknown as TickerData,
   '001450.KS': data_kr_001450 as unknown as TickerData,
-  '001510.KS': data_kr_001510 as unknown as TickerData,
+  '001530.KS': data_kr_001530 as unknown as TickerData,
   '001540.KQ': data_kr_001540 as unknown as TickerData,
   '001570.KS': data_kr_001570 as unknown as TickerData,
   '0015G0.KQ': data_kr_0015G0 as unknown as TickerData,
@@ -1477,6 +1445,7 @@ export const allTickersData: Record<string, TickerData> = {
   '001680.KS': data_kr_001680 as unknown as TickerData,
   '001720.KS': data_kr_001720 as unknown as TickerData,
   '001740.KS': data_kr_001740 as unknown as TickerData,
+  '0017J0.KQ': data_kr_0017J0 as unknown as TickerData,
   '001800.KS': data_kr_001800 as unknown as TickerData,
   '001810.KQ': data_kr_001810 as unknown as TickerData,
   '001820.KS': data_kr_001820 as unknown as TickerData,
@@ -1488,12 +1457,14 @@ export const allTickersData: Record<string, TickerData> = {
   '002680.KQ': data_kr_002680 as unknown as TickerData,
   '002790.KS': data_kr_002790 as unknown as TickerData,
   '002800.KQ': data_kr_002800 as unknown as TickerData,
+  '002840.KS': data_kr_002840 as unknown as TickerData,
   '002960.KS': data_kr_002960 as unknown as TickerData,
   '003090.KS': data_kr_003090 as unknown as TickerData,
   '003100.KQ': data_kr_003100 as unknown as TickerData,
   '003160.KS': data_kr_003160 as unknown as TickerData,
   '003230.KS': data_kr_003230 as unknown as TickerData,
   '003240.KS': data_kr_003240 as unknown as TickerData,
+  '003300.KS': data_kr_003300 as unknown as TickerData,
   '003310.KQ': data_kr_003310 as unknown as TickerData,
   '003380.KQ': data_kr_003380 as unknown as TickerData,
   '003470.KS': data_kr_003470 as unknown as TickerData,
@@ -1506,6 +1477,7 @@ export const allTickersData: Record<string, TickerData> = {
   '003690.KS': data_kr_003690 as unknown as TickerData,
   '003800.KQ': data_kr_003800 as unknown as TickerData,
   '003850.KS': data_kr_003850 as unknown as TickerData,
+  '0039P0.KQ': data_kr_0039P0 as unknown as TickerData,
   '004000.KS': data_kr_004000 as unknown as TickerData,
   '004020.KS': data_kr_004020 as unknown as TickerData,
   '004170.KS': data_kr_004170 as unknown as TickerData,
@@ -1517,7 +1489,6 @@ export const allTickersData: Record<string, TickerData> = {
   '004800.KS': data_kr_004800 as unknown as TickerData,
   '004990.KS': data_kr_004990 as unknown as TickerData,
   '005070.KS': data_kr_005070 as unknown as TickerData,
-  '005090.KS': data_kr_005090 as unknown as TickerData,
   '005160.KQ': data_kr_005160 as unknown as TickerData,
   '005180.KS': data_kr_005180 as unknown as TickerData,
   '005290.KQ': data_kr_005290 as unknown as TickerData,
@@ -1547,7 +1518,6 @@ export const allTickersData: Record<string, TickerData> = {
   '006280.KS': data_kr_006280 as unknown as TickerData,
   '006340.KS': data_kr_006340 as unknown as TickerData,
   '006360.KS': data_kr_006360 as unknown as TickerData,
-  '006380.KS': data_kr_006380 as unknown as TickerData,
   '006400.KS': data_kr_006400 as unknown as TickerData,
   '006620.KQ': data_kr_006620 as unknown as TickerData,
   '006650.KS': data_kr_006650 as unknown as TickerData,
@@ -1570,7 +1540,6 @@ export const allTickersData: Record<string, TickerData> = {
   '007770.KQ': data_kr_007770 as unknown as TickerData,
   '007810.KS': data_kr_007810 as unknown as TickerData,
   '007820.KQ': data_kr_007820 as unknown as TickerData,
-  '008290.KQ': data_kr_008290 as unknown as TickerData,
   '0082N0.KQ': data_kr_0082N0 as unknown as TickerData,
   '008370.KQ': data_kr_008370 as unknown as TickerData,
   '008470.KQ': data_kr_008470 as unknown as TickerData,
@@ -1611,6 +1580,7 @@ export const allTickersData: Record<string, TickerData> = {
   '011560.KQ': data_kr_011560 as unknown as TickerData,
   '011780.KS': data_kr_011780 as unknown as TickerData,
   '011790.KS': data_kr_011790 as unknown as TickerData,
+  '0117P0.KQ': data_kr_0117P0 as unknown as TickerData,
   '012210.KQ': data_kr_012210 as unknown as TickerData,
   '012330.KS': data_kr_012330 as unknown as TickerData,
   '012340.KQ': data_kr_012340 as unknown as TickerData,
@@ -1638,13 +1608,14 @@ export const allTickersData: Record<string, TickerData> = {
   '014940.KQ': data_kr_014940 as unknown as TickerData,
   '014950.KQ': data_kr_014950 as unknown as TickerData,
   '014970.KQ': data_kr_014970 as unknown as TickerData,
+  '0155E0.KQ': data_kr_0155E0 as unknown as TickerData,
+  '0156T0.KQ': data_kr_0156T0 as unknown as TickerData,
   '015710.KQ': data_kr_015710 as unknown as TickerData,
   '015750.KQ': data_kr_015750 as unknown as TickerData,
   '015760.KS': data_kr_015760 as unknown as TickerData,
   '016100.KQ': data_kr_016100 as unknown as TickerData,
   '016250.KQ': data_kr_016250 as unknown as TickerData,
   '016360.KS': data_kr_016360 as unknown as TickerData,
-  '016380.KS': data_kr_016380 as unknown as TickerData,
   '016600.KQ': data_kr_016600 as unknown as TickerData,
   '016670.KQ': data_kr_016670 as unknown as TickerData,
   '016790.KQ': data_kr_016790 as unknown as TickerData,
@@ -1689,6 +1660,8 @@ export const allTickersData: Record<string, TickerData> = {
   '021320.KQ': data_kr_021320 as unknown as TickerData,
   '021650.KQ': data_kr_021650 as unknown as TickerData,
   '021880.KQ': data_kr_021880 as unknown as TickerData,
+  '0218L0.KQ': data_kr_0218L0 as unknown as TickerData,
+  '0220W0.KS': data_kr_0220W0 as unknown as TickerData,
   '022100.KS': data_kr_022100 as unknown as TickerData,
   '022220.KQ': data_kr_022220 as unknown as TickerData,
   '023160.KQ': data_kr_023160 as unknown as TickerData,
@@ -1713,16 +1686,7 @@ export const allTickersData: Record<string, TickerData> = {
   '024880.KQ': data_kr_024880 as unknown as TickerData,
   '024910.KQ': data_kr_024910 as unknown as TickerData,
   '024940.KQ': data_kr_024940 as unknown as TickerData,
-  '024950.KQ': data_kr_024950 as unknown as TickerData,
-  '025320.KQ': data_kr_025320 as unknown as TickerData,
-  '025440.KQ': data_kr_025440 as unknown as TickerData,
   '025540.KS': data_kr_025540 as unknown as TickerData,
-  '025550.KQ': data_kr_025550 as unknown as TickerData,
-  '025770.KQ': data_kr_025770 as unknown as TickerData,
-  '025870.KQ': data_kr_025870 as unknown as TickerData,
-  '025880.KQ': data_kr_025880 as unknown as TickerData,
-  '025900.KQ': data_kr_025900 as unknown as TickerData,
-  '025950.KQ': data_kr_025950 as unknown as TickerData,
   '026960.KS': data_kr_026960 as unknown as TickerData,
   '028050.KS': data_kr_028050 as unknown as TickerData,
   '028260.KS': data_kr_028260 as unknown as TickerData,
@@ -1739,7 +1703,6 @@ export const allTickersData: Record<string, TickerData> = {
   '032830.KS': data_kr_032830 as unknown as TickerData,
   '032940.KQ': data_kr_032940 as unknown as TickerData,
   '033170.KQ': data_kr_033170 as unknown as TickerData,
-  '033240.KS': data_kr_033240 as unknown as TickerData,
   '033780.KS': data_kr_033780 as unknown as TickerData,
   '034020.KS': data_kr_034020 as unknown as TickerData,
   '034220.KS': data_kr_034220 as unknown as TickerData,
@@ -1782,6 +1745,7 @@ export const allTickersData: Record<string, TickerData> = {
   '064960.KS': data_kr_064960 as unknown as TickerData,
   '066570.KS': data_kr_066570 as unknown as TickerData,
   '066575.KS': data_kr_066575 as unknown as TickerData,
+  '066970.KS': data_kr_066970 as unknown as TickerData,
   '067280.KQ': data_kr_067280 as unknown as TickerData,
   '068270.KS': data_kr_068270 as unknown as TickerData,
   '069260.KS': data_kr_069260 as unknown as TickerData,
@@ -1794,7 +1758,6 @@ export const allTickersData: Record<string, TickerData> = {
   '073240.KS': data_kr_073240 as unknown as TickerData,
   '073490.KQ': data_kr_073490 as unknown as TickerData,
   '074600.KQ': data_kr_074600 as unknown as TickerData,
-  '075580.KS': data_kr_075580 as unknown as TickerData,
   '077970.KS': data_kr_077970 as unknown as TickerData,
   '078930.KS': data_kr_078930 as unknown as TickerData,
   '079160.KS': data_kr_079160 as unknown as TickerData,
@@ -1826,7 +1789,6 @@ export const allTickersData: Record<string, TickerData> = {
   '103590.KS': data_kr_103590 as unknown as TickerData,
   '104830.KQ': data_kr_104830 as unknown as TickerData,
   '105560.KS': data_kr_105560 as unknown as TickerData,
-  '108320.KS': data_kr_108320 as unknown as TickerData,
   '111770.KS': data_kr_111770 as unknown as TickerData,
   '112610.KS': data_kr_112610 as unknown as TickerData,
   '114090.KS': data_kr_114090 as unknown as TickerData,
@@ -1842,7 +1804,6 @@ export const allTickersData: Record<string, TickerData> = {
   '161390.KS': data_kr_161390 as unknown as TickerData,
   '161890.KS': data_kr_161890 as unknown as TickerData,
   '175330.KS': data_kr_175330 as unknown as TickerData,
-  '178920.KS': data_kr_178920 as unknown as TickerData,
   '180640.KS': data_kr_180640 as unknown as TickerData,
   '181710.KS': data_kr_181710 as unknown as TickerData,
   '185750.KS': data_kr_185750 as unknown as TickerData,
@@ -1866,9 +1827,11 @@ export const allTickersData: Record<string, TickerData> = {
   '267250.KS': data_kr_267250 as unknown as TickerData,
   '267260.KS': data_kr_267260 as unknown as TickerData,
   '267270.KS': data_kr_267270 as unknown as TickerData,
+  '268280.KS': data_kr_268280 as unknown as TickerData,
   '271560.KS': data_kr_271560 as unknown as TickerData,
   '272210.KS': data_kr_272210 as unknown as TickerData,
   '278470.KS': data_kr_278470 as unknown as TickerData,
+  '279570.KS': data_kr_279570 as unknown as TickerData,
   '280360.KS': data_kr_280360 as unknown as TickerData,
   '281820.KS': data_kr_281820 as unknown as TickerData,
   '282330.KS': data_kr_282330 as unknown as TickerData,
@@ -1902,12 +1865,13 @@ export const allTickersData: Record<string, TickerData> = {
   '439260.KS': data_kr_439260 as unknown as TickerData,
   '443060.KS': data_kr_443060 as unknown as TickerData,
   '450080.KS': data_kr_450080 as unknown as TickerData,
+  '453340.KS': data_kr_453340 as unknown as TickerData,
   '454910.KS': data_kr_454910 as unknown as TickerData,
-  '456040.KS': data_kr_456040 as unknown as TickerData,
   '457190.KS': data_kr_457190 as unknown as TickerData,
   '462870.KS': data_kr_462870 as unknown as TickerData,
   '475150.KS': data_kr_475150 as unknown as TickerData,
   '482630.KQ': data_kr_482630 as unknown as TickerData,
+  '483650.KS': data_kr_483650 as unknown as TickerData,
   '489790.KS': data_kr_489790 as unknown as TickerData,
   '499790.KS': data_kr_499790 as unknown as TickerData,
   'A': data_us_A as unknown as TickerData,
@@ -1917,7 +1881,6 @@ export const allTickersData: Record<string, TickerData> = {
   'ABEV': data_us_ABEV as unknown as TickerData,
   'ABNB': data_us_ABNB as unknown as TickerData,
   'ABT': data_us_ABT as unknown as TickerData,
-  'ABVX': data_us_ABVX as unknown as TickerData,
   'ACGL': data_us_ACGL as unknown as TickerData,
   'ACN': data_us_ACN as unknown as TickerData,
   'ADBE': data_us_ADBE as unknown as TickerData,
@@ -1935,7 +1898,6 @@ export const allTickersData: Record<string, TickerData> = {
   'AFG': data_us_AFG as unknown as TickerData,
   'AFL': data_us_AFL as unknown as TickerData,
   'AFRM': data_us_AFRM as unknown as TickerData,
-  'AG': data_us_AG as unknown as TickerData,
   'AGI': data_us_AGI as unknown as TickerData,
   'AGNC': data_us_AGNC as unknown as TickerData,
   'AHR': data_us_AHR as unknown as TickerData,
@@ -1961,7 +1923,6 @@ export const allTickersData: Record<string, TickerData> = {
   'AME': data_us_AME as unknown as TickerData,
   'AMGN': data_us_AMGN as unknown as TickerData,
   'AMH': data_us_AMH as unknown as TickerData,
-  'AMKR': data_us_AMKR as unknown as TickerData,
   'AMP': data_us_AMP as unknown as TickerData,
   'AMRZ': data_us_AMRZ as unknown as TickerData,
   'AMT': data_us_AMT as unknown as TickerData,
@@ -1982,7 +1943,6 @@ export const allTickersData: Record<string, TickerData> = {
   'ARM': data_us_ARM as unknown as TickerData,
   'ARMK': data_us_ARMK as unknown as TickerData,
   'ARW': data_us_ARW as unknown as TickerData,
-  'ARWR': data_us_ARWR as unknown as TickerData,
   'ARXS': data_us_ARXS as unknown as TickerData,
   'AS': data_us_AS as unknown as TickerData,
   'ASML': data_us_ASML as unknown as TickerData,
@@ -1992,14 +1952,12 @@ export const allTickersData: Record<string, TickerData> = {
   'ATI': data_us_ATI as unknown as TickerData,
   'ATO': data_us_ATO as unknown as TickerData,
   'AU': data_us_AU as unknown as TickerData,
-  'AUR': data_us_AUR as unknown as TickerData,
   'AVGO': data_us_AVGO as unknown as TickerData,
   'AVTR': data_us_AVTR as unknown as TickerData,
   'AVY': data_us_AVY as unknown as TickerData,
   'AWK': data_us_AWK as unknown as TickerData,
   'AXON': data_us_AXON as unknown as TickerData,
   'AXP': data_us_AXP as unknown as TickerData,
-  'AXSM': data_us_AXSM as unknown as TickerData,
   'AYI': data_us_AYI as unknown as TickerData,
   'AZN': data_us_AZN as unknown as TickerData,
   'B': data_us_B as unknown as TickerData,
@@ -2034,7 +1992,6 @@ export const allTickersData: Record<string, TickerData> = {
   'BKNG': data_us_BKNG as unknown as TickerData,
   'BKR': data_us_BKR as unknown as TickerData,
   'BLK': data_us_BLK as unknown as TickerData,
-  'BMNR': data_us_BMNR as unknown as TickerData,
   'BMO': data_us_BMO as unknown as TickerData,
   'BMRN': data_us_BMRN as unknown as TickerData,
   'BMY': data_us_BMY as unknown as TickerData,
@@ -2044,13 +2001,13 @@ export const allTickersData: Record<string, TickerData> = {
   'BNTX': data_us_BNTX as unknown as TickerData,
   'BNY': data_us_BNY as unknown as TickerData,
   'BP': data_us_BP as unknown as TickerData,
-  'BPOP': data_us_BPOP as unknown as TickerData,
   'BR': data_us_BR as unknown as TickerData,
   'BRK-A': data_us_BRK_A as unknown as TickerData,
   'BRK-B': data_us_BRK_B as unknown as TickerData,
   'BRO': data_us_BRO as unknown as TickerData,
   'BSAC': data_us_BSAC as unknown as TickerData,
   'BSBR': data_us_BSBR as unknown as TickerData,
+  'BSP': data_us_BSP as unknown as TickerData,
   'BSX': data_us_BSX as unknown as TickerData,
   'BSY': data_us_BSY as unknown as TickerData,
   'BTI': data_us_BTI as unknown as TickerData,
@@ -2082,15 +2039,13 @@ export const allTickersData: Record<string, TickerData> = {
   'CEG': data_us_CEG as unknown as TickerData,
   'CF': data_us_CF as unknown as TickerData,
   'CFG': data_us_CFG as unknown as TickerData,
-  'CFR': data_us_CFR as unknown as TickerData,
   'CG': data_us_CG as unknown as TickerData,
-  'CGNX': data_us_CGNX as unknown as TickerData,
   'CHD': data_us_CHD as unknown as TickerData,
   'CHKP': data_us_CHKP as unknown as TickerData,
   'CHRW': data_us_CHRW as unknown as TickerData,
   'CHT': data_us_CHT as unknown as TickerData,
   'CHTR': data_us_CHTR as unknown as TickerData,
-  'CHWY': data_us_CHWY as unknown as TickerData,
+  'CHYM': data_us_CHYM as unknown as TickerData,
   'CI': data_us_CI as unknown as TickerData,
   'CIB': data_us_CIB as unknown as TickerData,
   'CIEN': data_us_CIEN as unknown as TickerData,
@@ -2118,7 +2073,6 @@ export const allTickersData: Record<string, TickerData> = {
   'COO': data_us_COO as unknown as TickerData,
   'COP': data_us_COP as unknown as TickerData,
   'COR': data_us_COR as unknown as TickerData,
-  'CORT': data_us_CORT as unknown as TickerData,
   'COST': data_us_COST as unknown as TickerData,
   'CP': data_us_CP as unknown as TickerData,
   'CPAY': data_us_CPAY as unknown as TickerData,
@@ -2142,17 +2096,14 @@ export const allTickersData: Record<string, TickerData> = {
   'CSX': data_us_CSX as unknown as TickerData,
   'CTAS': data_us_CTAS as unknown as TickerData,
   'CTSH': data_us_CTSH as unknown as TickerData,
-  'CTVA': data_us_CTVA as unknown as TickerData,
   'CVE': data_us_CVE as unknown as TickerData,
   'CVNA': data_us_CVNA as unknown as TickerData,
   'CVS': data_us_CVS as unknown as TickerData,
   'CVX': data_us_CVX as unknown as TickerData,
   'CW': data_us_CW as unknown as TickerData,
   'CX': data_us_CX as unknown as TickerData,
-  'CYTK': data_us_CYTK as unknown as TickerData,
   'D': data_us_D as unknown as TickerData,
   'DAL': data_us_DAL as unknown as TickerData,
-  'DAR': data_us_DAR as unknown as TickerData,
   'DASH': data_us_DASH as unknown as TickerData,
   'DB': data_us_DB as unknown as TickerData,
   'DD': data_us_DD as unknown as TickerData,
@@ -2167,7 +2118,6 @@ export const allTickersData: Record<string, TickerData> = {
   'DHR': data_us_DHR as unknown as TickerData,
   'DINO': data_us_DINO as unknown as TickerData,
   'DIS': data_us_DIS as unknown as TickerData,
-  'DKNG': data_us_DKNG as unknown as TickerData,
   'DKS': data_us_DKS as unknown as TickerData,
   'DLR': data_us_DLR as unknown as TickerData,
   'DLTR': data_us_DLTR as unknown as TickerData,
@@ -2178,7 +2128,6 @@ export const allTickersData: Record<string, TickerData> = {
   'DOW': data_us_DOW as unknown as TickerData,
   'DPZ': data_us_DPZ as unknown as TickerData,
   'DRI': data_us_DRI as unknown as TickerData,
-  'DRS': data_us_DRS as unknown as TickerData,
   'DT': data_us_DT as unknown as TickerData,
   'DTE': data_us_DTE as unknown as TickerData,
   'DTM': data_us_DTM as unknown as TickerData,
@@ -2189,6 +2138,7 @@ export const allTickersData: Record<string, TickerData> = {
   'E': data_us_E as unknown as TickerData,
   'EBAY': data_us_EBAY as unknown as TickerData,
   'EC': data_us_EC as unknown as TickerData,
+  'ECHO': data_us_ECHO as unknown as TickerData,
   'ECL': data_us_ECL as unknown as TickerData,
   'ED': data_us_ED as unknown as TickerData,
   'EFX': data_us_EFX as unknown as TickerData,
@@ -2220,8 +2170,6 @@ export const allTickersData: Record<string, TickerData> = {
   'ES': data_us_ES as unknown as TickerData,
   'ESLT': data_us_ESLT as unknown as TickerData,
   'ESS': data_us_ESS as unknown as TickerData,
-  'ESTC': data_us_ESTC as unknown as TickerData,
-  'ET': data_us_ET as unknown as TickerData,
   'ETN': data_us_ETN as unknown as TickerData,
   'ETR': data_us_ETR as unknown as TickerData,
   'EVR': data_us_EVR as unknown as TickerData,
@@ -2241,6 +2189,7 @@ export const allTickersData: Record<string, TickerData> = {
   'FCX': data_us_FCX as unknown as TickerData,
   'FDS': data_us_FDS as unknown as TickerData,
   'FDX': data_us_FDX as unknown as TickerData,
+  'FDXF': data_us_FDXF as unknown as TickerData,
   'FE': data_us_FE as unknown as TickerData,
   'FER': data_us_FER as unknown as TickerData,
   'FERG': data_us_FERG as unknown as TickerData,
@@ -2264,6 +2213,8 @@ export const allTickersData: Record<string, TickerData> = {
   'FOX': data_us_FOX as unknown as TickerData,
   'FOXA': data_us_FOXA as unknown as TickerData,
   'FRHC': data_us_FRHC as unknown as TickerData,
+  'FRO': data_us_FRO as unknown as TickerData,
+  'FROG': data_us_FROG as unknown as TickerData,
   'FRT': data_us_FRT as unknown as TickerData,
   'FSLR': data_us_FSLR as unknown as TickerData,
   'FTAI': data_us_FTAI as unknown as TickerData,
@@ -2288,6 +2239,7 @@ export const allTickersData: Record<string, TickerData> = {
   'GIB': data_us_GIB as unknown as TickerData,
   'GILD': data_us_GILD as unknown as TickerData,
   'GIS': data_us_GIS as unknown as TickerData,
+  'GKOS': data_us_GKOS as unknown as TickerData,
   'GL': data_us_GL as unknown as TickerData,
   'GLPI': data_us_GLPI as unknown as TickerData,
   'GLW': data_us_GLW as unknown as TickerData,
@@ -2311,7 +2263,6 @@ export const allTickersData: Record<string, TickerData> = {
   'HALO': data_us_HALO as unknown as TickerData,
   'HAS': data_us_HAS as unknown as TickerData,
   'HBAN': data_us_HBAN as unknown as TickerData,
-  'HBM': data_us_HBM as unknown as TickerData,
   'HCA': data_us_HCA as unknown as TickerData,
   'HD': data_us_HD as unknown as TickerData,
   'HDB': data_us_HDB as unknown as TickerData,
@@ -2319,12 +2270,11 @@ export const allTickersData: Record<string, TickerData> = {
   'HEI-A': data_us_HEI_A as unknown as TickerData,
   'HIG': data_us_HIG as unknown as TickerData,
   'HII': data_us_HII as unknown as TickerData,
-  'HL': data_us_HL as unknown as TickerData,
   'HLN': data_us_HLN as unknown as TickerData,
   'HLT': data_us_HLT as unknown as TickerData,
   'HMC': data_us_HMC as unknown as TickerData,
-  'HMY': data_us_HMY as unknown as TickerData,
   'HON': data_us_HON as unknown as TickerData,
+  'HONA': data_us_HONA as unknown as TickerData,
   'HOOD': data_us_HOOD as unknown as TickerData,
   'HPE': data_us_HPE as unknown as TickerData,
   'HPQ': data_us_HPQ as unknown as TickerData,
@@ -2343,8 +2293,8 @@ export const allTickersData: Record<string, TickerData> = {
   'IBM': data_us_IBM as unknown as TickerData,
   'IBN': data_us_IBN as unknown as TickerData,
   'ICE': data_us_ICE as unknown as TickerData,
+  'ICLR': data_us_ICLR as unknown as TickerData,
   'IDXX': data_us_IDXX as unknown as TickerData,
-  'IESC': data_us_IESC as unknown as TickerData,
   'IEX': data_us_IEX as unknown as TickerData,
   'IFF': data_us_IFF as unknown as TickerData,
   'IHG': data_us_IHG as unknown as TickerData,
@@ -2352,17 +2302,16 @@ export const allTickersData: Record<string, TickerData> = {
   'INCY': data_us_INCY as unknown as TickerData,
   'INFY': data_us_INFY as unknown as TickerData,
   'ING': data_us_ING as unknown as TickerData,
+  'INIO': data_us_INIO as unknown as TickerData,
   'INSM': data_us_INSM as unknown as TickerData,
   'INTC': data_us_INTC as unknown as TickerData,
   'INTU': data_us_INTU as unknown as TickerData,
   'INVH': data_us_INVH as unknown as TickerData,
   'IONQ': data_us_IONQ as unknown as TickerData,
-  'IONS': data_us_IONS as unknown as TickerData,
   'IOT': data_us_IOT as unknown as TickerData,
   'IP': data_us_IP as unknown as TickerData,
   'IQV': data_us_IQV as unknown as TickerData,
   'IR': data_us_IR as unknown as TickerData,
-  'IREN': data_us_IREN as unknown as TickerData,
   'IRM': data_us_IRM as unknown as TickerData,
   'ISRG': data_us_ISRG as unknown as TickerData,
   'IT': data_us_IT as unknown as TickerData,
@@ -2399,8 +2348,9 @@ export const allTickersData: Record<string, TickerData> = {
   'KNX': data_us_KNX as unknown as TickerData,
   'KO': data_us_KO as unknown as TickerData,
   'KR': data_us_KR as unknown as TickerData,
+  'KRYS': data_us_KRYS as unknown as TickerData,
   'KSPI': data_us_KSPI as unknown as TickerData,
-  'KVUE': data_us_KVUE as unknown as TickerData,
+  'KYMR': data_us_KYMR as unknown as TickerData,
   'L': data_us_L as unknown as TickerData,
   'LAMR': data_us_LAMR as unknown as TickerData,
   'LDOS': data_us_LDOS as unknown as TickerData,
@@ -2451,7 +2401,6 @@ export const allTickersData: Record<string, TickerData> = {
   'MFC': data_us_MFC as unknown as TickerData,
   'MFG': data_us_MFG as unknown as TickerData,
   'MGA': data_us_MGA as unknown as TickerData,
-  'MGM': data_us_MGM as unknown as TickerData,
   'MICC': data_us_MICC as unknown as TickerData,
   'MKC': data_us_MKC as unknown as TickerData,
   'MKC-V': data_us_MKC_V as unknown as TickerData,
@@ -2465,7 +2414,6 @@ export const allTickersData: Record<string, TickerData> = {
   'MOG-A': data_us_MOG_A as unknown as TickerData,
   'MOG-B': data_us_MOG_B as unknown as TickerData,
   'MOH': data_us_MOH as unknown as TickerData,
-  'MP': data_us_MP as unknown as TickerData,
   'MPC': data_us_MPC as unknown as TickerData,
   'MPLX': data_us_MPLX as unknown as TickerData,
   'MPWR': data_us_MPWR as unknown as TickerData,
@@ -2495,7 +2443,6 @@ export const allTickersData: Record<string, TickerData> = {
   'NFLX': data_us_NFLX as unknown as TickerData,
   'NGG': data_us_NGG as unknown as TickerData,
   'NI': data_us_NI as unknown as TickerData,
-  'NIO': data_us_NIO as unknown as TickerData,
   'NKE': data_us_NKE as unknown as TickerData,
   'NLY': data_us_NLY as unknown as TickerData,
   'NMR': data_us_NMR as unknown as TickerData,
@@ -2585,8 +2532,7 @@ export const allTickersData: Record<string, TickerData> = {
   'PRU': data_us_PRU as unknown as TickerData,
   'PS': data_us_PS as unknown as TickerData,
   'PSA': data_us_PSA as unknown as TickerData,
-  'PSKY': data_us_PSKY as unknown as TickerData,
-  'PSLV': data_us_PSLV as unknown as TickerData,
+  'PSO': data_us_PSO as unknown as TickerData,
   'PSX': data_us_PSX as unknown as TickerData,
   'PTC': data_us_PTC as unknown as TickerData,
   'PUK': data_us_PUK as unknown as TickerData,
@@ -2622,7 +2568,6 @@ export const allTickersData: Record<string, TickerData> = {
   'RNR': data_us_RNR as unknown as TickerData,
   'ROIV': data_us_ROIV as unknown as TickerData,
   'ROK': data_us_ROK as unknown as TickerData,
-  'ROKU': data_us_ROKU as unknown as TickerData,
   'ROL': data_us_ROL as unknown as TickerData,
   'ROP': data_us_ROP as unknown as TickerData,
   'ROST': data_us_ROST as unknown as TickerData,
@@ -2637,10 +2582,8 @@ export const allTickersData: Record<string, TickerData> = {
   'RVTY': data_us_RVTY as unknown as TickerData,
   'RY': data_us_RY as unknown as TickerData,
   'RYAAY': data_us_RYAAY as unknown as TickerData,
-  'RYAN': data_us_RYAN as unknown as TickerData,
   'SAIL': data_us_SAIL as unknown as TickerData,
   'SAN': data_us_SAN as unknown as TickerData,
-  'SANM': data_us_SANM as unknown as TickerData,
   'SAP': data_us_SAP as unknown as TickerData,
   'SBAC': data_us_SBAC as unknown as TickerData,
   'SBS': data_us_SBS as unknown as TickerData,
@@ -2658,6 +2601,7 @@ export const allTickersData: Record<string, TickerData> = {
   'SHW': data_us_SHW as unknown as TickerData,
   'SITM': data_us_SITM as unknown as TickerData,
   'SJM': data_us_SJM as unknown as TickerData,
+  'SKHY': data_us_SKHY as unknown as TickerData,
   'SKM': data_us_SKM as unknown as TickerData,
   'SLB': data_us_SLB as unknown as TickerData,
   'SLF': data_us_SLF as unknown as TickerData,
@@ -2677,10 +2621,10 @@ export const allTickersData: Record<string, TickerData> = {
   'SOLS': data_us_SOLS as unknown as TickerData,
   'SOLV': data_us_SOLV as unknown as TickerData,
   'SONY': data_us_SONY as unknown as TickerData,
+  'SPCX': data_us_SPCX as unknown as TickerData,
   'SPG': data_us_SPG as unknown as TickerData,
   'SPGI': data_us_SPGI as unknown as TickerData,
   'SPOT': data_us_SPOT as unknown as TickerData,
-  'SPXC': data_us_SPXC as unknown as TickerData,
   'SPY': data_us_SPY as unknown as TickerData,
   'SQM': data_us_SQM as unknown as TickerData,
   'SRE': data_us_SRE as unknown as TickerData,
@@ -2696,7 +2640,6 @@ export const allTickersData: Record<string, TickerData> = {
   'STZ': data_us_STZ as unknown as TickerData,
   'SU': data_us_SU as unknown as TickerData,
   'SUI': data_us_SUI as unknown as TickerData,
-  'SUN': data_us_SUN as unknown as TickerData,
   'SUNB': data_us_SUNB as unknown as TickerData,
   'SUZ': data_us_SUZ as unknown as TickerData,
   'SW': data_us_SW as unknown as TickerData,
@@ -2719,7 +2662,6 @@ export const allTickersData: Record<string, TickerData> = {
   'TER': data_us_TER as unknown as TickerData,
   'TEVA': data_us_TEVA as unknown as TickerData,
   'TFC': data_us_TFC as unknown as TickerData,
-  'TFII': data_us_TFII as unknown as TickerData,
   'TGT': data_us_TGT as unknown as TickerData,
   'THC': data_us_THC as unknown as TickerData,
   'TIGO': data_us_TIGO as unknown as TickerData,
@@ -2750,7 +2692,6 @@ export const allTickersData: Record<string, TickerData> = {
   'TSN': data_us_TSN as unknown as TickerData,
   'TT': data_us_TT as unknown as TickerData,
   'TTE': data_us_TTE as unknown as TickerData,
-  'TTMI': data_us_TTMI as unknown as TickerData,
   'TTWO': data_us_TTWO as unknown as TickerData,
   'TU': data_us_TU as unknown as TickerData,
   'TW': data_us_TW as unknown as TickerData,
@@ -2790,7 +2731,7 @@ export const allTickersData: Record<string, TickerData> = {
   'VLO': data_us_VLO as unknown as TickerData,
   'VLTO': data_us_VLTO as unknown as TickerData,
   'VMC': data_us_VMC as unknown as TickerData,
-  'VNOM': data_us_VNOM as unknown as TickerData,
+  'VMRK': data_us_VMRK as unknown as TickerData,
   'VOD': data_us_VOD as unknown as TickerData,
   'VRSK': data_us_VRSK as unknown as TickerData,
   'VRSN': data_us_VRSN as unknown as TickerData,
@@ -2803,7 +2744,6 @@ export const allTickersData: Record<string, TickerData> = {
   'W': data_us_W as unknown as TickerData,
   'WAB': data_us_WAB as unknown as TickerData,
   'WAT': data_us_WAT as unknown as TickerData,
-  'WBD': data_us_WBD as unknown as TickerData,
   'WCC': data_us_WCC as unknown as TickerData,
   'WCN': data_us_WCN as unknown as TickerData,
   'WDAY': data_us_WDAY as unknown as TickerData,
@@ -2818,7 +2758,6 @@ export const allTickersData: Record<string, TickerData> = {
   'WM': data_us_WM as unknown as TickerData,
   'WMB': data_us_WMB as unknown as TickerData,
   'WMG': data_us_WMG as unknown as TickerData,
-  'WMS': data_us_WMS as unknown as TickerData,
   'WMT': data_us_WMT as unknown as TickerData,
   'WPC': data_us_WPC as unknown as TickerData,
   'WPM': data_us_WPM as unknown as TickerData,
@@ -2836,7 +2775,6 @@ export const allTickersData: Record<string, TickerData> = {
   'WY': data_us_WY as unknown as TickerData,
   'XEL': data_us_XEL as unknown as TickerData,
   'XOM': data_us_XOM as unknown as TickerData,
-  'XPEV': data_us_XPEV as unknown as TickerData,
   'XPO': data_us_XPO as unknown as TickerData,
   'XYL': data_us_XYL as unknown as TickerData,
   'XYZ': data_us_XYZ as unknown as TickerData,
