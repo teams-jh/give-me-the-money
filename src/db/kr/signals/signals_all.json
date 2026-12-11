@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 11:35",
+  "generated_at": "2026-12-11 12:51",
   "market": "kr",
   "analyzed_count": 496,
   "skipped_count": 4,
@@ -38196,6 +38196,125 @@
       ]
     },
     {
+      "ticker": "012450.KS",
+      "name": "한화에어로스페이스",
+      "sector": "Industrials",
+      "totalScore": -1.5,
+      "techScore": -1,
+      "fundScore": -0.5,
+      "rsi": 49.28,
+      "macd": -3328.3907,
+      "bandWidth": 27.89,
+      "volRatio": 1.38,
+      "atr": 40076.6465,
+      "stopLoss": 639885.03,
+      "mdd": -62.59,
+      "high52w": 1537000,
+      "low52w": 575000,
+      "stochK": 66.17,
+      "roc20": 9.2,
+      "mfi": 80.48,
+      "adx": 23.67,
+      "supertrendDir": "bullish",
+      "pe": null,
+      "pb": null,
+      "roe": 0.14987999,
+      "roa": 0.03809,
+      "dividendYield": 0.0097,
+      "insiderPct": 0.36789,
+      "shortRatio": null,
+      "earningsTrend": "deteriorating",
+      "alerts": [
+        {
+          "type": "mdd_warning",
+          "direction": "bearish",
+          "strength": "strong",
+          "label": "최대낙폭 경보 (MDD -62.59%)",
+          "value": -62.59,
+          "scoreAffecting": false
+        },
+        {
+          "type": "pv_bullish_divergence",
+          "direction": "bullish",
+          "strength": "weak",
+          "label": "가격-거래량 강세 다이버전스 (가격 -22.7% / 거래량 -30.8%)",
+          "value": -30.769187000743315,
+          "scoreAffecting": true
+        },
+        {
+          "type": "stoch_golden_cross",
+          "direction": "bullish",
+          "strength": "normal",
+          "label": "Stochastic 골든크로스 (1봉 전)",
+          "value": 71.22,
+          "scoreAffecting": true
+        },
+        {
+          "type": "stoch_dead_cross",
+          "direction": "bearish",
+          "strength": "normal",
+          "label": "Stochastic 데드크로스 (당일)",
+          "value": 66.17,
+          "scoreAffecting": true
+        },
+        {
+          "type": "roc_bearish",
+          "direction": "bearish",
+          "strength": "normal",
+          "label": "ROC 하락 모멘텀 (5d:-2.9% 20d:+9.2% 60d:-38.4%)",
+          "scoreAffecting": true
+        },
+        {
+          "type": "mfi_overbought",
+          "direction": "bearish",
+          "strength": "normal",
+          "label": "MFI 과매수 (80.48)",
+          "value": 80.48,
+          "scoreAffecting": true
+        },
+        {
+          "type": "mfi_rsi_positive_gap",
+          "direction": "bullish",
+          "strength": "weak",
+          "label": "MFI-RSI 괴리 +31.2 (거래량 대비 가격 상승 부족)",
+          "value": 31.200000000000003,
+          "scoreAffecting": false
+        },
+        {
+          "type": "supertrend_bullish_hold",
+          "direction": "bullish",
+          "strength": "weak",
+          "label": "Supertrend 상승 추세 유지 (선: 624,002.128)",
+          "value": 624002.1277,
+          "scoreAffecting": true
+        },
+        {
+          "type": "earnings_deteriorating",
+          "direction": "bearish",
+          "strength": "strong",
+          "label": "적자 전환 (직전 흑자→최신 적자 -1371억)",
+          "value": -137100000000,
+          "scoreAffecting": true
+        },
+        {
+          "type": "insider_high",
+          "direction": "bullish",
+          "strength": "normal",
+          "label": "내부자 보유 높음 (36.8%)",
+          "value": 36.789,
+          "scoreAffecting": true
+        },
+        {
+          "type": "peg_undervalued",
+          "direction": "bullish",
+          "strength": "weak",
+          "label": "PEG 저평가 (0.58 — 성장 대비 저평가)",
+          "value": 0.58,
+          "scoreAffecting": true
+        }
+      ]
+    },
+    {
       "ticker": "034020.KS",
       "name": "두산에너빌리티",
       "sector": "Industrials",
@@ -44026,125 +44145,6 @@
           "strength": "normal",
           "label": "자본 잠식 위험 (ROE -8.4%)",
           "value": -8.408999999999999,
-          "scoreAffecting": true
-        }
-      ]
-    },
-    {
-      "ticker": "012450.KS",
-      "name": "한화에어로스페이스",
-      "sector": "Industrials",
-      "totalScore": -2.5,
-      "techScore": -2,
-      "fundScore": -0.5,
-      "rsi": 53.74,
-      "macd": -3739.486,
-      "bandWidth": 27.87,
-      "volRatio": 0.81,
-      "atr": 40082.5424,
-      "stopLoss": 661876.19,
-      "mdd": -62.59,
-      "high52w": 1537000,
-      "low52w": 575000,
-      "stochK": 71.22,
-      "roc20": 10.4,
-      "mfi": 85.27,
-      "adx": 25.03,
-      "supertrendDir": "bullish",
-      "pe": null,
-      "pb": null,
-      "roe": 0.14987999,
-      "roa": 0.03809,
-      "dividendYield": 0.0098,
-      "insiderPct": 0.36789,
-      "shortRatio": null,
-      "earningsTrend": "deteriorating",
-      "alerts": [
-        {
-          "type": "mdd_warning",
-          "direction": "bearish",
-          "strength": "strong",
-          "label": "최대낙폭 경보 (MDD -62.59%)",
-          "value": -62.59,
-          "scoreAffecting": false
-        },
-        {
-          "type": "pv_bullish_divergence",
-          "direction": "bullish",
-          "strength": "weak",
-          "label": "가격-거래량 강세 다이버전스 (가격 -18.7% / 거래량 -31.1%)",
-          "value": -31.109225377447537,
-          "scoreAffecting": true
-        },
-        {
-          "type": "stoch_dead_cross",
-          "direction": "bearish",
-          "strength": "strong",
-          "label": "Stochastic 데드크로스 (과매수 영역) (4봉 전)",
-          "value": 87.19,
-          "scoreAffecting": true
-        },
-        {
-          "type": "stoch_golden_cross",
-          "direction": "bullish",
-          "strength": "normal",
-          "label": "Stochastic 골든크로스 (당일)",
-          "value": 71.22,
-          "scoreAffecting": true
-        },
-        {
-          "type": "roc_bearish",
-          "direction": "bearish",
-          "strength": "normal",
-          "label": "ROC 하락 모멘텀 (5d:-3.9% 20d:+10.4% 60d:-33.2%)",
-          "scoreAffecting": true
-        },
-        {
-          "type": "mfi_overbought",
-          "direction": "bearish",
-          "strength": "normal",
-          "label": "MFI 과매수 (85.27)",
-          "value": 85.27,
-          "scoreAffecting": true
-        },
-        {
-          "type": "mfi_rsi_positive_gap",
-          "direction": "bullish",
-          "strength": "weak",
-          "label": "MFI-RSI 괴리 +31.5 (거래량 대비 가격 상승 부족)",
-          "value": 31.529999999999994,
-          "scoreAffecting": false
-        },
-        {
-          "type": "supertrend_bullish_hold",
-          "direction": "bullish",
-          "strength": "weak",
-          "label": "Supertrend 상승 추세 유지 (선: 624,002.128)",
-          "value": 624002.1277,
-          "scoreAffecting": true
-        },
-        {
-          "type": "earnings_deteriorating",
-          "direction": "bearish",
-          "strength": "strong",
-          "label": "적자 전환 (직전 흑자→최신 적자 -1371억)",
-          "value": -137100000000,
-          "scoreAffecting": true
-        },
-        {
-          "type": "insider_high",
-          "direction": "bullish",
-          "strength": "normal",
-          "label": "내부자 보유 높음 (36.8%)",
-          "value": 36.789,
-          "scoreAffecting": true
-        },
-        {
-          "type": "peg_undervalued",
-          "direction": "bullish",
-          "strength": "weak",
-          "label": "PEG 저평가 (0.58 — 성장 대비 저평가)",
-          "value": 0.58,
           "scoreAffecting": true
         }
       ]
