@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 09:51",
+  "generated_at": "2026-12-16 10:39",
   "market": "kr",
   "analyzed_count": 497,
   "skipped_count": 3,
@@ -37665,6 +37665,91 @@
       ]
     },
     {
+      "ticker": "016600.KQ",
+      "name": "큐캐피탈",
+      "sector": null,
+      "totalScore": -1.5,
+      "techScore": -1.5,
+      "fundScore": 0,
+      "rsi": 41.35,
+      "macd": -42.3325,
+      "bandWidth": 15.27,
+      "volRatio": 0.37,
+      "atr": 72.441,
+      "stopLoss": 1590.34,
+      "mdd": -68.32,
+      "high52w": 5000,
+      "low52w": 1584,
+      "stochK": 54.69,
+      "roc20": -0.76,
+      "mfi": 62.48,
+      "adx": 19.03,
+      "supertrendDir": "bearish",
+      "pe": null,
+      "pb": null,
+      "roe": null,
+      "roa": null,
+      "dividendYield": null,
+      "insiderPct": null,
+      "shortRatio": null,
+      "earningsTrend": "insufficient",
+      "alerts": [
+        {
+          "type": "dead_cross_5_20",
+          "direction": "bearish",
+          "strength": "weak",
+          "label": "데드크로스 MA5/MA20 (1봉 전)",
+          "scoreAffecting": true
+        },
+        {
+          "type": "obv_bullish_divergence",
+          "direction": "bullish",
+          "strength": "normal",
+          "label": "OBV 상승 다이버전스 (가격↓ OBV↑, 20봉 기준)",
+          "scoreAffecting": true
+        },
+        {
+          "type": "mdd_warning",
+          "direction": "bearish",
+          "strength": "strong",
+          "label": "최대낙폭 경보 (MDD -68.32%)",
+          "value": -68.32,
+          "scoreAffecting": false
+        },
+        {
+          "type": "pv_bullish_divergence",
+          "direction": "bullish",
+          "strength": "weak",
+          "label": "가격-거래량 강세 다이버전스 (가격 -23.5% / 거래량 -41.2%)",
+          "value": -41.22611629405666,
+          "scoreAffecting": true
+        },
+        {
+          "type": "roc_strong_bearish",
+          "direction": "bearish",
+          "strength": "strong",
+          "label": "ROC 전 구간 하락 모멘텀 (5d:-1.6% 20d:-0.8% 60d:-30.9%)",
+          "scoreAffecting": true
+        },
+        {
+          "type": "mfi_rsi_positive_gap",
+          "direction": "bullish",
+          "strength": "weak",
+          "label": "MFI-RSI 괴리 +21.1 (거래량 대비 가격 상승 부족)",
+          "value": 21.129999999999995,
+          "scoreAffecting": false
+        },
+        {
+          "type": "supertrend_bearish_hold",
+          "direction": "bearish",
+          "strength": "weak",
+          "label": "Supertrend 하락 추세 유지 (선: 1,868.413)",
+          "value": 1868.4133,
+          "scoreAffecting": true
+        }
+      ]
+    },
+    {
       "ticker": "016920.KQ",
       "name": "카스",
       "sector": null,
@@ -41259,77 +41344,6 @@
           "strength": "normal",
           "label": "자본 잠식 위험 (ROE -6.5%)",
           "value": -6.521000000000001,
-          "scoreAffecting": true
-        }
-      ]
-    },
-    {
-      "ticker": "016600.KQ",
-      "name": "큐캐피탈",
-      "sector": null,
-      "totalScore": -2,
-      "techScore": -2,
-      "fundScore": 0,
-      "rsi": 40.89,
-      "macd": -45.5524,
-      "bandWidth": 15.27,
-      "volRatio": 0.25,
-      "atr": 78.0618,
-      "stopLoss": 1578.91,
-      "mdd": -68.32,
-      "high52w": 5000,
-      "low52w": 1584,
-      "stochK": 56.57,
-      "roc20": -3.03,
-      "mfi": 62.74,
-      "adx": 19.69,
-      "supertrendDir": "bearish",
-      "pe": null,
-      "pb": null,
-      "roe": null,
-      "roa": null,
-      "dividendYield": null,
-      "insiderPct": null,
-      "shortRatio": null,
-      "earningsTrend": "insufficient",
-      "alerts": [
-        {
-          "type": "mdd_warning",
-          "direction": "bearish",
-          "strength": "strong",
-          "label": "최대낙폭 경보 (MDD -68.32%)",
-          "value": -68.32,
-          "scoreAffecting": false
-        },
-        {
-          "type": "pv_bullish_divergence",
-          "direction": "bullish",
-          "strength": "weak",
-          "label": "가격-거래량 강세 다이버전스 (가격 -22.6% / 거래량 -20.5%)",
-          "value": -20.533043340290934,
-          "scoreAffecting": true
-        },
-        {
-          "type": "roc_strong_bearish",
-          "direction": "bearish",
-          "strength": "strong",
-          "label": "ROC 전 구간 하락 모멘텀 (5d:-2.3% 20d:-3.0% 60d:-31.1%)",
-          "scoreAffecting": true
-        },
-        {
-          "type": "mfi_rsi_positive_gap",
-          "direction": "bullish",
-          "strength": "weak",
-          "label": "MFI-RSI 괴리 +21.9 (거래량 대비 가격 상승 부족)",
-          "value": 21.85,
-          "scoreAffecting": false
-        },
-        {
-          "type": "supertrend_bearish_hold",
-          "direction": "bearish",
-          "strength": "weak",
-          "label": "Supertrend 하락 추세 유지 (선: 1,868.413)",
-          "value": 1868.4133,
           "scoreAffecting": true
         }
       ]
