@@ -1,0 +1,1112 @@
+{
+  "generated_at": "2026-12-29 00:13",
+  "market": "us",
+  "config": {
+    "market": "us",
+    "n": null,
+    "periods": [
+      "1m",
+      "3m",
+      "1y"
+    ],
+    "periodConfigs": {
+      "1m": {
+        "barUnit": "daily",
+        "trendBase": "highlow",
+        "trendAlgo": "regression",
+        "zigzagThreshold": 5,
+        "regressionStdDev": 2,
+        "trendStartDate": "",
+        "trendEndDate": "",
+        "trendTouchBasis": "both",
+        "trendTouchTolerance": 2,
+        "trendBreakoutTolerance": 5,
+        "filterStartDate": "",
+        "filterEndDate": "",
+        "slopeFilter": "negative",
+        "slopeMin": "",
+        "slopeMax": ""
+      },
+      "3m": {
+        "barUnit": "daily",
+        "trendBase": "highlow",
+        "trendAlgo": "regression",
+        "zigzagThreshold": 5,
+        "regressionStdDev": 2,
+        "trendStartDate": "",
+        "trendEndDate": "",
+        "trendTouchBasis": "both",
+        "trendTouchTolerance": 2,
+        "trendBreakoutTolerance": 5,
+        "filterStartDate": "",
+        "filterEndDate": "",
+        "slopeFilter": "negative",
+        "slopeMin": "",
+        "slopeMax": ""
+      },
+      "1y": {
+        "barUnit": "weekly",
+        "trendBase": "highlow",
+        "trendAlgo": "regression",
+        "zigzagThreshold": 5,
+        "regressionStdDev": 2,
+        "trendStartDate": "",
+        "trendEndDate": "",
+        "trendTouchBasis": "both",
+        "trendTouchTolerance": 2,
+        "trendBreakoutTolerance": 5,
+        "filterStartDate": "",
+        "filterEndDate": "",
+        "slopeFilter": "negative",
+        "slopeMin": "",
+        "slopeMax": ""
+      }
+    },
+    "patternFilter": {
+      "enabled": true,
+      "minTouches": 3
+    }
+  },
+  "result_count": 2,
+  "results": [
+    {
+      "ticker": "COIN",
+      "name": "Coinbase Global, Inc.",
+      "periodStats": {
+        "3m": {
+          "touchCount": 3,
+          "breakoutCount": 1,
+          "slope": -15.874629591281664
+        }
+      },
+      "longestPeriodResult": {
+        "ticker": "COIN",
+        "name": "Coinbase Global, Inc.",
+        "touchCount": 3,
+        "closeTouchCount": 1,
+        "highTouchCount": 2,
+        "breakoutCount": 1,
+        "closeBreakoutCount": 0,
+        "highBreakoutCount": 1,
+        "prices": [
+          {
+            "date": "2026-09-29",
+            "open": 197.53,
+            "high": 197.63,
+            "low": 188.14,
+            "close": 190.02
+          },
+          {
+            "date": "2026-09-30",
+            "open": 195.5,
+            "high": 198.66,
+            "low": 184.29,
+            "close": 186.41
+          },
+          {
+            "date": "2026-10-01",
+            "open": 186.01,
+            "high": 192.31,
+            "low": 185.7,
+            "close": 189.29
+          },
+          {
+            "date": "2026-10-02",
+            "open": 194.64,
+            "high": 200.35,
+            "low": 180.81,
+            "close": 183
+          },
+          {
+            "date": "2026-10-05",
+            "open": 186.91,
+            "high": 191.78,
+            "low": 184.12,
+            "close": 188.22
+          },
+          {
+            "date": "2026-10-06",
+            "open": 188.51,
+            "high": 192.8,
+            "low": 184.83,
+            "close": 185.74
+          },
+          {
+            "date": "2026-10-07",
+            "open": 180.23,
+            "high": 181.2,
+            "low": 177,
+            "close": 178.45
+          },
+          {
+            "date": "2026-10-08",
+            "open": 175.03,
+            "high": 179.05,
+            "low": 171.81,
+            "close": 172
+          },
+          {
+            "date": "2026-10-09",
+            "open": 174.82,
+            "high": 183.61,
+            "low": 171.6,
+            "close": 179.39
+          },
+          {
+            "date": "2026-10-12",
+            "open": 179.45,
+            "high": 184.23,
+            "low": 176.8,
+            "close": 180.39
+          },
+          {
+            "date": "2026-10-13",
+            "open": 179.58,
+            "high": 183,
+            "low": 178.6,
+            "close": 181.79
+          },
+          {
+            "date": "2026-10-14",
+            "open": 178.72,
+            "high": 182.39,
+            "low": 171.41,
+            "close": 172.89
+          },
+          {
+            "date": "2026-10-15",
+            "open": 167.89,
+            "high": 185.49,
+            "low": 165.8,
+            "close": 183.81
+          },
+          {
+            "date": "2026-10-16",
+            "open": 181.04,
+            "high": 183.4,
+            "low": 168.86,
+            "close": 173.16
+          },
+          {
+            "date": "2026-10-19",
+            "open": 175.58,
+            "high": 176.26,
+            "low": 167.49,
+            "close": 168.45
+          },
+          {
+            "date": "2026-10-20",
+            "open": 166.22,
+            "high": 176.3,
+            "low": 165.9,
+            "close": 170.85
+          },
+          {
+            "date": "2026-10-21",
+            "open": 175,
+            "high": 180.6,
+            "low": 172.04,
+            "close": 177.08
+          },
+          {
+            "date": "2026-10-22",
+            "open": 170.25,
+            "high": 173.64,
+            "low": 166.73,
+            "close": 169.09
+          },
+          {
+            "date": "2026-10-23",
+            "open": 168,
+            "high": 169.84,
+            "low": 163.33,
+            "close": 164.45
+          },
+          {
+            "date": "2026-10-26",
+            "open": 159.66,
+            "high": 162.47,
+            "low": 155.31,
+            "close": 159.6
+          },
+          {
+            "date": "2026-10-27",
+            "open": 160.33,
+            "high": 161.87,
+            "low": 157.75,
+            "close": 161.09
+          },
+          {
+            "date": "2026-10-28",
+            "open": 157.16,
+            "high": 162.46,
+            "low": 156.64,
+            "close": 162.32
+          },
+          {
+            "date": "2026-10-29",
+            "open": 157.62,
+            "high": 163.6,
+            "low": 157.61,
+            "close": 160.59
+          },
+          {
+            "date": "2026-10-30",
+            "open": 148.23,
+            "high": 148.5,
+            "low": 136.89,
+            "close": 143.54
+          },
+          {
+            "date": "2026-11-02",
+            "open": 140.36,
+            "high": 143.77,
+            "low": 135.46,
+            "close": 137.83
+          },
+          {
+            "date": "2026-11-03",
+            "open": 138.32,
+            "high": 150.51,
+            "low": 137.89,
+            "close": 145.45
+          },
+          {
+            "date": "2026-11-04",
+            "open": 142,
+            "high": 153.33,
+            "low": 141.83,
+            "close": 151.5
+          },
+          {
+            "date": "2026-11-05",
+            "open": 149.03,
+            "high": 151.58,
+            "low": 133.5,
+            "close": 136.82
+          },
+          {
+            "date": "2026-11-06",
+            "open": 136.55,
+            "high": 139.28,
+            "low": 131.55,
+            "close": 134.76
+          },
+          {
+            "date": "2026-11-09",
+            "open": 131.36,
+            "high": 139.75,
+            "low": 131.1,
+            "close": 136.1
+          },
+          {
+            "date": "2026-11-10",
+            "open": 132.51,
+            "high": 136.25,
+            "low": 129.41,
+            "close": 132.13
+          },
+          {
+            "date": "2026-11-11",
+            "open": 133.09,
+            "high": 138.86,
+            "low": 132.87,
+            "close": 136.27
+          },
+          {
+            "date": "2026-11-12",
+            "open": 129.93,
+            "high": 135.1,
+            "low": 129.63,
+            "close": 130.67
+          },
+          {
+            "date": "2026-11-13",
+            "open": 127.27,
+            "high": 130.6,
+            "low": 125.38,
+            "close": 127.65
+          },
+          {
+            "date": "2026-11-16",
+            "open": 119.31,
+            "high": 122.99,
+            "low": 117.32,
+            "close": 119.84
+          },
+          {
+            "date": "2026-11-17",
+            "open": 118.25,
+            "high": 121.61,
+            "low": 114.11,
+            "close": 115.02
+          },
+          {
+            "date": "2026-11-18",
+            "open": 115.2,
+            "high": 115.7,
+            "low": 109.94,
+            "close": 110.51
+          },
+          {
+            "date": "2026-11-19",
+            "open": 114.44,
+            "high": 115.54,
+            "low": 108.8,
+            "close": 108.87
+          },
+          {
+            "date": "2026-11-20",
+            "open": 106.88,
+            "high": 111.09,
+            "low": 101.71,
+            "close": 101.97
+          },
+          {
+            "date": "2026-11-23",
+            "open": 109.56,
+            "high": 111.4,
+            "low": 107.17,
+            "close": 108.78
+          },
+          {
+            "date": "2026-11-24",
+            "open": 107.2,
+            "high": 107.5,
+            "low": 101.91,
+            "close": 102.35
+          },
+          {
+            "date": "2026-11-25",
+            "open": 98.12,
+            "high": 104.31,
+            "low": 94.88,
+            "close": 103.72
+          },
+          {
+            "date": "2026-11-27",
+            "open": 108.53,
+            "high": 108.9,
+            "low": 104.42,
+            "close": 107.04
+          },
+          {
+            "date": "2026-11-30",
+            "open": 106,
+            "high": 108.85,
+            "low": 102.93,
+            "close": 103.91
+          },
+          {
+            "date": "2026-12-01",
+            "open": 110.95,
+            "high": 113.62,
+            "low": 109.29,
+            "close": 109.59
+          },
+          {
+            "date": "2026-12-02",
+            "open": 107.55,
+            "high": 110.99,
+            "low": 106.82,
+            "close": 108.1
+          },
+          {
+            "date": "2026-12-03",
+            "open": 97.95,
+            "high": 101.69,
+            "low": 95.43,
+            "close": 97.38
+          },
+          {
+            "date": "2026-12-04",
+            "open": 95.4,
+            "high": 98.08,
+            "low": 90.67,
+            "close": 91.32
+          },
+          {
+            "date": "2026-12-07",
+            "open": 90.75,
+            "high": 99.35,
+            "low": 90.32,
+            "close": 98.55
+          },
+          {
+            "date": "2026-12-08",
+            "open": 98.5,
+            "high": 99.72,
+            "low": 94.82,
+            "close": 98.67
+          },
+          {
+            "date": "2026-12-09",
+            "open": 103.37,
+            "high": 111.72,
+            "low": 103.37,
+            "close": 107.39
+          },
+          {
+            "date": "2026-12-10",
+            "open": 104.74,
+            "high": 106.96,
+            "low": 98.9,
+            "close": 100.59
+          },
+          {
+            "date": "2026-12-11",
+            "open": 99.38,
+            "high": 100.44,
+            "low": 97.05,
+            "close": 97.53
+          },
+          {
+            "date": "2026-12-14",
+            "open": 97.73,
+            "high": 99.61,
+            "low": 94,
+            "close": 94.69
+          },
+          {
+            "date": "2026-12-15",
+            "open": 93.95,
+            "high": 94.4,
+            "low": 88.85,
+            "close": 90.3
+          },
+          {
+            "date": "2026-12-16",
+            "open": 87.97,
+            "high": 89.32,
+            "low": 84.7,
+            "close": 86.57
+          },
+          {
+            "date": "2026-12-17",
+            "open": 89.53,
+            "high": 93.18,
+            "low": 88.86,
+            "close": 92.87
+          },
+          {
+            "date": "2026-12-18",
+            "open": 90.04,
+            "high": 93.79,
+            "low": 89.82,
+            "close": 93.67
+          },
+          {
+            "date": "2026-12-21",
+            "open": 93.97,
+            "high": 98.5,
+            "low": 92.43,
+            "close": 96.83
+          },
+          {
+            "date": "2026-12-22",
+            "open": 96.33,
+            "high": 97.31,
+            "low": 92.7,
+            "close": 97.08
+          },
+          {
+            "date": "2026-12-23",
+            "open": 97,
+            "high": 98.44,
+            "low": 95.19,
+            "close": 98.23
+          },
+          {
+            "date": "2026-12-24",
+            "open": 101.2,
+            "high": 102.96,
+            "low": 99.06,
+            "close": 101.72
+          },
+          {
+            "date": "2026-12-28",
+            "open": 97.23,
+            "high": 99.13,
+            "low": 96.86,
+            "close": 98.08
+          }
+        ],
+        "resistanceData": [
+          {
+            "x": 1790640000000,
+            "y": 5.426648434766663
+          },
+          {
+            "x": 1798416000000,
+            "y": 4.565188096526371
+          }
+        ],
+        "supportData": [
+          {
+            "x": 1790640000000,
+            "y": 5.171656414834641
+          },
+          {
+            "x": 1798416000000,
+            "y": 4.310196076594349
+          }
+        ],
+        "latestResistance": 4.565188096526371,
+        "touchPoints": [
+          {
+            "x": 1792540800000,
+            "y": 5.196284640982885,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1796774400000,
+            "y": 4.715995741076976,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1797984000000,
+            "y": 4.5873116676867784,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1798070400000,
+            "y": 4.634340563287871,
+            "priceType": "high",
+            "type": "breakout"
+          }
+        ],
+        "filteredTouchPoints": [
+          {
+            "x": 1792540800000,
+            "y": 5.196284640982885,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1796774400000,
+            "y": 4.715995741076976,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1797984000000,
+            "y": 4.5873116676867784,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1798070400000,
+            "y": 4.634340563287871,
+            "priceType": "high",
+            "type": "breakout"
+          }
+        ],
+        "slopeType": "negative",
+        "slope": -15.874629591281664,
+        "totalCount": 4
+      }
+    },
+    {
+      "ticker": "TKO",
+      "name": "TKO Group Holdings, Inc.",
+      "periodStats": {
+        "1y": {
+          "touchCount": 5,
+          "breakoutCount": 2,
+          "slope": -1.0807798678110314
+        }
+      },
+      "longestPeriodResult": {
+        "ticker": "TKO",
+        "name": "TKO Group Holdings, Inc.",
+        "touchCount": 5,
+        "closeTouchCount": 3,
+        "highTouchCount": 2,
+        "breakoutCount": 2,
+        "closeBreakoutCount": 2,
+        "highBreakoutCount": 0,
+        "prices": [
+          {
+            "date": "2026-01-09",
+            "open": 205.05,
+            "high": 205.98,
+            "low": 198.14,
+            "close": 199.63
+          },
+          {
+            "date": "2026-01-16",
+            "open": 198.29,
+            "high": 213.02,
+            "low": 197.95,
+            "close": 203.27
+          },
+          {
+            "date": "2026-01-23",
+            "open": 203.77,
+            "high": 207.64,
+            "low": 196.91,
+            "close": 204.91
+          },
+          {
+            "date": "2026-01-30",
+            "open": 203.44,
+            "high": 204.76,
+            "low": 192.52,
+            "close": 202.58
+          },
+          {
+            "date": "2026-02-06",
+            "open": 201.86,
+            "high": 212.19,
+            "low": 196.82,
+            "close": 211.9
+          },
+          {
+            "date": "2026-02-13",
+            "open": 211.54,
+            "high": 216.66,
+            "low": 199.2,
+            "close": 206.75
+          },
+          {
+            "date": "2026-02-20",
+            "open": 208.01,
+            "high": 214.6,
+            "low": 206.98,
+            "close": 211.12
+          },
+          {
+            "date": "2026-02-27",
+            "open": 210,
+            "high": 226.94,
+            "low": 203.16,
+            "close": 223.87
+          },
+          {
+            "date": "2026-03-06",
+            "open": 223.9,
+            "high": 226.34,
+            "low": 201.7,
+            "close": 202.68
+          },
+          {
+            "date": "2026-03-13",
+            "open": 199.15,
+            "high": 210.86,
+            "low": 192.91,
+            "close": 194.57
+          },
+          {
+            "date": "2026-03-20",
+            "open": 195.36,
+            "high": 203.98,
+            "low": 186.95,
+            "close": 188.38
+          },
+          {
+            "date": "2026-03-27",
+            "open": 192.54,
+            "high": 198.54,
+            "low": 183.77,
+            "close": 189.2
+          },
+          {
+            "date": "2026-04-02",
+            "open": 187.78,
+            "high": 208.57,
+            "low": 187.24,
+            "close": 203.76
+          },
+          {
+            "date": "2026-04-10",
+            "open": 203.73,
+            "high": 203.84,
+            "low": 188.47,
+            "close": 197.37
+          },
+          {
+            "date": "2026-04-17",
+            "open": 196.36,
+            "high": 198.94,
+            "low": 180.58,
+            "close": 186.31
+          },
+          {
+            "date": "2026-04-24",
+            "open": 183.52,
+            "high": 189.2,
+            "low": 180.63,
+            "close": 186.5
+          },
+          {
+            "date": "2026-05-01",
+            "open": 186,
+            "high": 190.19,
+            "low": 180.53,
+            "close": 185.95
+          },
+          {
+            "date": "2026-05-08",
+            "open": 185.21,
+            "high": 193.59,
+            "low": 182.37,
+            "close": 186.79
+          },
+          {
+            "date": "2026-05-15",
+            "open": 186.12,
+            "high": 196.75,
+            "low": 182,
+            "close": 190.07
+          },
+          {
+            "date": "2026-05-22",
+            "open": 190.55,
+            "high": 196.17,
+            "low": 188.71,
+            "close": 191.5
+          },
+          {
+            "date": "2026-05-29",
+            "open": 192.15,
+            "high": 206.07,
+            "low": 186.38,
+            "close": 205.18
+          },
+          {
+            "date": "2026-06-05",
+            "open": 205.46,
+            "high": 212,
+            "low": 197.83,
+            "close": 203.49
+          },
+          {
+            "date": "2026-06-12",
+            "open": 202.96,
+            "high": 216.7,
+            "low": 198.82,
+            "close": 203.36
+          },
+          {
+            "date": "2026-06-18",
+            "open": 203.13,
+            "high": 204.98,
+            "low": 192.64,
+            "close": 198.78
+          },
+          {
+            "date": "2026-06-26",
+            "open": 197.84,
+            "high": 217.13,
+            "low": 195.8,
+            "close": 215.88
+          },
+          {
+            "date": "2026-07-02",
+            "open": 214.75,
+            "high": 218.85,
+            "low": 193.5,
+            "close": 194.42
+          },
+          {
+            "date": "2026-07-10",
+            "open": 193.03,
+            "high": 198.28,
+            "low": 182.51,
+            "close": 184.4
+          },
+          {
+            "date": "2026-07-17",
+            "open": 185.56,
+            "high": 188.32,
+            "low": 180.06,
+            "close": 185.13
+          },
+          {
+            "date": "2026-07-24",
+            "open": 184.33,
+            "high": 186.24,
+            "low": 178.5,
+            "close": 180.62
+          },
+          {
+            "date": "2026-07-31",
+            "open": 183.28,
+            "high": 187.65,
+            "low": 179,
+            "close": 181.81
+          },
+          {
+            "date": "2026-08-07",
+            "open": 182.94,
+            "high": 194.51,
+            "low": 180.25,
+            "close": 186.56
+          },
+          {
+            "date": "2026-08-14",
+            "open": 186.48,
+            "high": 202.69,
+            "low": 185.61,
+            "close": 201.28
+          },
+          {
+            "date": "2026-08-21",
+            "open": 199.67,
+            "high": 203.04,
+            "low": 192.03,
+            "close": 193.14
+          },
+          {
+            "date": "2026-08-28",
+            "open": 194.23,
+            "high": 196.19,
+            "low": 182.91,
+            "close": 184.64
+          },
+          {
+            "date": "2026-09-04",
+            "open": 184.19,
+            "high": 192.54,
+            "low": 181.21,
+            "close": 186.01
+          },
+          {
+            "date": "2026-09-11",
+            "open": 184.46,
+            "high": 196.06,
+            "low": 180.21,
+            "close": 190.31
+          },
+          {
+            "date": "2026-09-18",
+            "open": 191.33,
+            "high": 197.81,
+            "low": 185.48,
+            "close": 189.26
+          },
+          {
+            "date": "2026-09-25",
+            "open": 189.28,
+            "high": 193.41,
+            "low": 180,
+            "close": 182.67
+          },
+          {
+            "date": "2026-10-02",
+            "open": 184.19,
+            "high": 184.64,
+            "low": 171.19,
+            "close": 175.58
+          },
+          {
+            "date": "2026-10-09",
+            "open": 174.78,
+            "high": 183.36,
+            "low": 171.19,
+            "close": 178.01
+          },
+          {
+            "date": "2026-10-16",
+            "open": 178.71,
+            "high": 179.25,
+            "low": 170.92,
+            "close": 175.5
+          },
+          {
+            "date": "2026-10-23",
+            "open": 175.55,
+            "high": 180.49,
+            "low": 171.82,
+            "close": 173.07
+          },
+          {
+            "date": "2026-10-30",
+            "open": 172.75,
+            "high": 182.04,
+            "low": 170.14,
+            "close": 180.68
+          },
+          {
+            "date": "2026-11-06",
+            "open": 181.13,
+            "high": 199.98,
+            "low": 180.63,
+            "close": 191
+          },
+          {
+            "date": "2026-11-13",
+            "open": 192.88,
+            "high": 201.98,
+            "low": 191.18,
+            "close": 195.42
+          },
+          {
+            "date": "2026-11-20",
+            "open": 195.93,
+            "high": 195.93,
+            "low": 177.56,
+            "close": 177.99
+          },
+          {
+            "date": "2026-11-27",
+            "open": 180.55,
+            "high": 194.56,
+            "low": 180.38,
+            "close": 193.7
+          },
+          {
+            "date": "2026-12-04",
+            "open": 193.84,
+            "high": 209.07,
+            "low": 191.45,
+            "close": 208.37
+          },
+          {
+            "date": "2026-12-11",
+            "open": 209.78,
+            "high": 215.48,
+            "low": 199.64,
+            "close": 214.55
+          },
+          {
+            "date": "2026-12-18",
+            "open": 215.57,
+            "high": 223.75,
+            "low": 210.27,
+            "close": 212.88
+          },
+          {
+            "date": "2026-12-24",
+            "open": 213.84,
+            "high": 227.64,
+            "low": 212.2,
+            "close": 227.05
+          },
+          {
+            "date": "2026-12-28",
+            "open": 225.25,
+            "high": 227.11,
+            "low": 224.95,
+            "close": 225.37
+          }
+        ],
+        "resistanceData": [
+          {
+            "x": 1767916800000,
+            "y": 5.421959738827835
+          },
+          {
+            "x": 1798416000000,
+            "y": 5.363360289529764
+          }
+        ],
+        "supportData": [
+          {
+            "x": 1767916800000,
+            "y": 5.175954003940828
+          },
+          {
+            "x": 1798416000000,
+            "y": 5.117354554642757
+          }
+        ],
+        "latestResistance": 5.363360289529764,
+        "touchPoints": [
+          {
+            "x": 1772150400000,
+            "y": 5.41106552623979,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1781222400000,
+            "y": 5.378513908542313,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1782432000000,
+            "y": 5.374722697750442,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1782950400000,
+            "y": 5.388386563636904,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1797552000000,
+            "y": 5.360728626669434,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1798070400000,
+            "y": 5.42517025754396,
+            "priceType": "close",
+            "type": "breakout"
+          },
+          {
+            "x": 1798416000000,
+            "y": 5.417743496030575,
+            "priceType": "close",
+            "type": "breakout"
+          }
+        ],
+        "filteredTouchPoints": [
+          {
+            "x": 1772150400000,
+            "y": 5.41106552623979,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1781222400000,
+            "y": 5.378513908542313,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1782432000000,
+            "y": 5.374722697750442,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1782950400000,
+            "y": 5.388386563636904,
+            "priceType": "high",
+            "type": "touch"
+          },
+          {
+            "x": 1797552000000,
+            "y": 5.360728626669434,
+            "priceType": "close",
+            "type": "touch"
+          },
+          {
+            "x": 1798070400000,
+            "y": 5.42517025754396,
+            "priceType": "close",
+            "type": "breakout"
+          },
+          {
+            "x": 1798416000000,
+            "y": 5.417743496030575,
+            "priceType": "close",
+            "type": "breakout"
+          }
+        ],
+        "slopeType": "negative",
+        "slope": -1.0807798678110314,
+        "totalCount": 7
+      }
+    }
+  ]
+}
